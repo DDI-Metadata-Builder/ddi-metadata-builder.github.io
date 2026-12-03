@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ddi-metadata-builder.github.io/sitemap.xml

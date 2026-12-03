@@ -3,7 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DDI Codebook Studio</title>
+  <title>DDI Codebook Studio – DDI Metadata Editor &amp; XML Generator</title>
+  <meta name="description" content="DDI Codebook Studio is a free, browser-based tool for creating, editing, validating, and generating DDI Codebook XML metadata for research data documentation.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://ddi-metadata-builder.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DDI Codebook Studio">
+  <meta property="og:title" content="DDI Codebook Studio – DDI Metadata Editor &amp; XML Generator">
+  <meta property="og:description" content="Create, edit, structurally validate, and generate DDI Codebook XML metadata in your browser.">
+  <meta property="og:url" content="https://ddi-metadata-builder.github.io/">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "DDI Codebook Studio",
+      "url": "https://ddi-metadata-builder.github.io/",
+      "description": "A free, browser-based editor for creating, editing, structurally validating, and generating DDI Codebook 2.6 XML metadata for research data documentation.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires a modern web browser with JavaScript enabled.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "creator": {
+        "@type": "Person",
+        "name": "Xiaoyao Han"
+      },
+      "featureList": [
+        "Create and edit DDI Codebook 2.6 metadata",
+        "Import DDI XML or JSON metadata",
+        "Generate XML and JSON metadata previews",
+        "Run schema-aware structural checks locally in the browser"
+      ]
+    }
+  </script>
   <link rel="icon" href="assets/favicon-48.png?v=1" type="image/png" sizes="48x48">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-6CML08RPWY"></script>
@@ -51,13 +86,14 @@
     @media(max-width:980px){header{height:auto;min-height:84px;padding:16px 20px;align-items:flex-start}.actions{flex-wrap:wrap;justify-content:flex-end}main{gap:18px;padding:18px 20px 30px}.editor{padding:0;border:1px solid var(--line)}.editor form{padding:16px}.preview{position:static;height:auto;border:1px solid var(--line)}}
     @media(max-width:640px){.tabs{gap:6px;overflow:auto;padding:8px 10px 0}.tabs button{padding:0 9px}}
     .xml-workbench{margin-top:16px}.xml-tree-status{margin:0;padding:14px 16px;color:var(--muted);font-size:12px}.xml-tree{max-height:560px;overflow:auto;padding:0 16px 16px}.xml-tree details{margin:7px 0;border:1px solid #dce5ee;border-radius:7px;background:#fbfdff}.xml-tree summary{display:flex;align-items:center;gap:7px;padding:8px 10px;color:#344054;cursor:pointer;font-size:12px}.xml-tree summary code{color:#315f9a;font-weight:700}.xml-tree .tree-meta{color:#667085;font-size:11px}.xml-tree .tree-body{padding:0 10px 10px}.xml-tree .tree-doc{margin:0 0 8px;color:#667085;font-size:11px}.xml-tree .tree-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.xml-tree .tree-field{display:flex;flex-direction:column;gap:4px;font-size:11px;color:#475467}.xml-tree input,.xml-tree textarea,.xml-tree select{width:100%;padding:6px 7px;border:1px solid #cbd5e1;border-radius:5px;background:#fff;color:var(--ink);font:12px/1.35 ui-monospace,SFMono-Regular,Menlo,monospace}.xml-tree textarea{min-height:54px;resize:vertical}.xml-tree .tree-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}.xml-tree .tree-actions button,.xml-tree .tree-actions select{height:30px;font-size:11px}.xml-tree .tree-actions button{border:1px solid #b6c6dd;border-radius:5px;background:#fff;color:var(--navy);padding:0 8px}.xml-tree .tree-actions button.remove-tree{border-color:#f1c5c2;color:var(--danger)}.xml-tree .tree-children{margin-left:10px;padding-left:10px;border-left:2px solid #e7eef6}.xml-advanced{margin:0 16px 16px;border-top:1px solid var(--line);padding-top:12px}.xml-advanced summary{color:#315f9a;cursor:pointer;font-size:12px;font-weight:700}.xml-advanced p{margin:7px 0;color:var(--muted);font-size:11px}.xml-advanced textarea{width:100%;min-height:160px;margin:4px 0 8px;padding:9px;border:1px solid #cbd5e1;border-radius:6px;font:11px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;resize:vertical}
-    #validationResult{white-space:pre-line}.ddi-help{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;margin-left:4px;border:1px solid #8ba5ca;border-radius:50%;color:#315f9a;text-decoration:none;font:800 10px/1 system-ui,-apple-system,sans-serif;vertical-align:middle}.ddi-help:hover{border-color:var(--blue);background:#edf4ff;color:var(--blue)}.ddi-help:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+    #validationResult{white-space:pre-line}.ddi-help{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;margin-left:4px;border:1px solid #8ba5ca;border-radius:50%;color:#315f9a;text-decoration:none;font:800 10px/1 system-ui,-apple-system,sans-serif;vertical-align:middle}.ddi-help:hover{border-color:var(--blue);background:#edf4ff;color:var(--blue)}.ddi-help:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}.site-introduction{max-width:1440px;margin:0 auto;padding:16px 36px 0}.site-introduction h2{margin:0 0 4px;color:#18355e;font-size:14px;letter-spacing:-.01em}.site-introduction p{max-width:880px;margin:0;color:#53657b;font-size:13px}@media(max-width:980px){.site-introduction{padding-right:20px;padding-left:20px}}
   </style>
   <link rel="stylesheet" href="assets/site-shell.css">
 </head>
 <body data-page="home">
   <div data-site-header></div>
   <section class="intro intro-actions"><div class="actions"><span id="importFeedback" role="status"></span><button id="validateXml" type="button">Validate XML</button><label class="file-label" for="fileInput">Import XML / JSON</label><input id="fileInput" type="file" accept=".xml,.json,application/xml,application/json,text/xml" hidden><button id="loadExample" type="button">Load example</button><button id="clearAll" type="button">Clear</button><button id="downloadTop" class="primary" type="button">Download XML</button></div></section>
+  <section class="site-introduction" aria-labelledby="site-introduction-title"><h2 id="site-introduction-title">DDI Codebook metadata editor</h2><p>DDI Codebook Studio is a free, browser-based DDI metadata editor and XML generator for research data documentation. Researchers, data managers, and research data infrastructure professionals can create, edit, structurally validate, and export DDI-Codebook 2.6 metadata locally in their browser.</p></section>
   <main>
     <section class="editor"><nav class="tabs" aria-label="DDI Codebook descriptive sections"><button class="active" data-tab="document-description">Document Description</button><button data-tab="study-description">Study Description</button><button data-tab="file-description">File Description</button><button data-tab="data-description">Data Description</button><button data-tab="other-related-material">Other Related Material</button></nav>
       <form id="form">
