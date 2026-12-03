@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?catalogue-generator test-suite?>
+<codeBook xmlns="ddi:codebook:2_6" xmlns:dc="http://purl.org/dc/terms/" version="2.6" codeBookAgency="ODF" custom-root-attribute="retain-me">
+  <!-- This comment must survive a round trip. -->
+  <docDscr xml:lang="en">
+    <citation>
+      <titlStmt>
+        <titl>Original document title</titl>
+        <subTitl xml:lang="de">Mehrsprachiger Untertitel</subTitl>
+      </titlStmt>
+      <prodStmt><language languageCode="en"/><producer source="archive">Archive</producer><producer source="publisher">Secondary archive</producer></prodStmt>
+    </citation>
+    <notes><ExtLink URI="https://example.org/document" custom-link-attribute="keep"/></notes>
+  </docDscr>
+  <stdyDscr>
+    <citation><titlStmt><titl>Original study title</titl><IDNo agency="DataCite">10.1234/example</IDNo></titlStmt></citation>
+    <stdyInfo><abstract>Before <emph>mixed</emph> after.</abstract><sumDscr><nation>Germany</nation></sumDscr></stdyInfo>
+    <notes><dc:title>Namespaced extension content</dc:title></notes>
+  </stdyDscr>
+  <fileDscr custom-file-attribute="retain"><fileTxt><fileName>example.csv</fileName><fileCont>Example data file</fileCont><fileType>CSV</fileType></fileTxt></fileDscr>
+  <dataDscr>
+    <var name="age" custom-variable-attribute="retain">
+      <labl xml:lang="en">Age</labl>
+      <txt>Respondent age</txt>
+      <catgry custom-category-attribute="retain"><catValu>1</catValu><labl>18–29</labl></catgry>
+      <concept>Unsupported form content must remain</concept>
+      <varFormat type="numeric"/>
+      <notes><ExtLink URI="https://example.org/age"/></notes>
+    </var>
+  </dataDscr>
+  <otherMat><labl>Supplementary material</labl></otherMat>
+</codeBook>

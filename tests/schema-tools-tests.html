@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>DDI schema metadata tests</title>
+<script src="../assets/ddi-xml-document.js"></script>
+<script src="../assets/ddi-schema-tools.js"></script>
+<pre id="results"></pre>
+<script>
+  const results = [];
+  const test = (name, run) => {
+    try { run(); results.push('PASS  ' + name); }
+    catch (error) { results.push('FAIL  ' + name + '\n      ' + error.message); }
+  };
+  const assert = (condition, message) => { if (!condition) throw new Error(message); };
+
+  (async () => {
+    const schema = await DdiSchemaTools.load();
+    test('generated metadata includes the DDI 2.6 root and local dependencies', () => {
+      assert(schema.rootElement === '{ddi:codebook:2_6}codeBook', 'wrong root element');
+      assert(schema.sourceFiles.some(file => file.path === 'schemas/codebook.xsd'), 'codebook.xsd is missing');
+      assert(schema.sourceFiles.some(file => file.path === 'schemas/ddi-xhtml11.xsd'), 'XHTML dependency is missing');
+    });
+
+    test('schema-aware validation recognises a minimal valid DDI structure', () => {
+      const documentXml = new DOMParser().parseFromString('<codeBook xmlns="ddi:codebook:2_6" version="2.6"><stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation></stdyDscr></codeBook>', 'application/xml');
+      const result = DdiSchemaTools.validate(schema, documentXml);
+      assert(result.errors.length === 0, result.errors.join(' '));
+    });
+
+    test('schema-aware validation catches ordering and required children', () => {
+      const documentXml = new DOMParser().parseFromString('<codeBook xmlns="ddi:codebook:2_6" version="2.6"><fileDscr/><stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation></stdyDscr></codeBook>', 'application/xml');
+      const result = DdiSchemaTools.validate(schema, documentXml);
+      assert(result.errors.some(error => error.includes('child order')), 'incorrect child order was not reported');
+    });
+
+    test('generic DOM helpers insert a schema child in DDI order', () => {
+      const state = DdiXmlDocument.parse('<codeBook xmlns="ddi:codebook:2_6" version="2.6"><stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation></stdyDscr></codeBook>');
+      const root = state.document.documentElement;
+      const child = DdiXmlDocument.createSchemaElement(state, '{ddi:codebook:2_6}docDscr');
+      DdiXmlDocument.insertSchemaChild(root, child, DdiSchemaTools.orderForParent(schema, root));
+      assert(root.children[0].localName === 'docDscr', 'new child was not inserted before stdyDscr');
+    });
+
+    document.querySelector('#results').textContent = results.join('\n');
+    if (results.some(result => result.startsWith('FAIL'))) throw new Error('Schema metadata tests failed.');
+  })().catch(error => {
+    document.querySelector('#results').textContent = 'FAIL  schema metadata could not be loaded\n      ' + error.message;
+    throw error;
+  });
+</script>
+</html>

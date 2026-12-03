@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>DDI XML preservation tests</title>
+<script src="../assets/ddi-xml-document.js"></script>
+<pre id="results"></pre>
+<script>
+  const fixture = `<?xml version="1.0" encoding="UTF-8"?>
+<?catalogue-generator test-suite?>
+<codeBook xmlns="ddi:codebook:2_6" xmlns:dc="http://purl.org/dc/terms/" version="2.6" codeBookAgency="ODF" custom-root-attribute="retain-me">
+  <!-- This comment must survive a round trip. -->
+  <docDscr xml:lang="en"><citation><titlStmt><titl>Original document title</titl><subTitl xml:lang="de">Mehrsprachiger Untertitel</subTitl></titlStmt><prodStmt><language languageCode="en"/><producer source="archive">Archive</producer><producer source="publisher">Secondary archive</producer></prodStmt></citation><notes><ExtLink URI="https://example.org/document" custom-link-attribute="keep"/></notes></docDscr>
+  <stdyDscr><citation><titlStmt><titl>Original study title</titl><IDNo agency="DataCite">10.1234/example</IDNo></titlStmt></citation><stdyInfo><abstract>Before <emph>mixed</emph> after.</abstract><sumDscr><nation>Germany</nation></sumDscr></stdyInfo><notes><dc:title>Namespaced extension content</dc:title></notes></stdyDscr>
+  <fileDscr custom-file-attribute="retain"><fileTxt><fileName>example.csv</fileName><fileCont>Example data file</fileCont><fileType>CSV</fileType></fileTxt></fileDscr>
+  <dataDscr><var name="age" custom-variable-attribute="retain"><labl xml:lang="en">Age</labl><txt>Respondent age</txt><catgry custom-category-attribute="retain"><catValu>1</catValu><labl>18–29</labl></catgry><concept>Unsupported form content must remain</concept><varFormat type="numeric"/><notes><ExtLink URI="https://example.org/age"/></notes></var></dataDscr>
+  <otherMat><labl>Supplementary material</labl></otherMat>
+</codeBook>`;
+
+  const results = [];
+  const test = (name, run) => {
+    try { run(); results.push('PASS  ' + name); }
+    catch (error) { results.push('FAIL  ' + name + '\n      ' + error.message); }
+  };
+  const assert = (condition, message) => { if (!condition) throw new Error(message); };
+  const includes = (xml, value) => assert(xml.includes(value), 'missing ' + value);
+
+  test('unaltered complex XML round-trips without losing preserved content', () => {
+    const state = DdiXmlDocument.parse(fixture);
+    const output = DdiXmlDocument.serialize(state);
+    ['<?catalogue-generator test-suite?>', '<!-- This comment must survive a round trip. -->', 'custom-root-attribute="retain-me"', 'custom-file-attribute="retain"', 'custom-variable-attribute="retain"', 'custom-category-attribute="retain"', 'custom-link-attribute="keep"', 'xml:lang="de"', '<dc:title>Namespaced extension content</dc:title>', '<concept>Unsupported form content must remain</concept>', 'Before <emph>mixed</emph> after.', '<otherMat>'].forEach(marker => includes(output, marker));
+    assert(state.isDdi26, 'DDI 2.6 namespace and version were not detected');
+  });
+
+  test('editing one supported field leaves unrelated XML intact', () => {
+    const state = DdiXmlDocument.parse(fixture);
+    DdiXmlDocument.updateField(state, 'studyTitle', 'Changed study title');
+    const output = DdiXmlDocument.serialize(state);
+    includes(output, '<titl>Changed study title</titl>');
+    includes(output, '<titl>Original document title</titl>');
+    includes(output, 'custom-variable-attribute="retain"');
+    includes(output, '<concept>Unsupported form content must remain</concept>');
+    assert((output.match(/<producer\b/g) || []).length === 2, 'a repeated producer was lost');
+  });
+
+  test('variable and category edits target their imported nodes', () => {
+    const state = DdiXmlDocument.parse(fixture);
+    const variables = [{ name: 'age', label: 'Age', description: 'Respondent age', formatType: 'numeric', notesUri: 'https://example.org/age', question: '', categories: [{ value: '1', label: '18–29' }] }];
+    DdiXmlDocument.bindVariables(state, variables);
+    variables[0].label = 'Respondent age';
+    variables[0].categories[0].label = 'Young adult';
+    DdiXmlDocument.updateVariable(state, variables[0], 'label');
+    DdiXmlDocument.updateCategory(state, variables[0], variables[0].categories[0], 'label');
+    const output = DdiXmlDocument.serialize(state);
+    includes(output, '<labl xml:lang="en">Respondent age</labl>');
+    includes(output, '<labl>Young adult</labl>');
+    includes(output, '<concept>Unsupported form content must remain</concept>');
+  });
+
+  test('multiple data files can be read, edited, and added without losing the original file', () => {
+    const state = DdiXmlDocument.parse('<codeBook xmlns="ddi:codebook:2_6" version="2.6"><stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation></stdyDscr><fileDscr custom-file-attribute="retain"><fileTxt><fileName>first.csv</fileName></fileTxt></fileDscr><fileDscr><fileTxt><fileName>second.csv</fileName></fileTxt></fileDscr><dataDscr/></codeBook>');
+    const files = DdiXmlDocument.readFiles(state);
+    assert(files.length === 2, 'both imported fileDscr elements were not read');
+    files[1].description = 'Second file description';
+    DdiXmlDocument.updateFile(state, files[1], 'description');
+    const thirdFile = { name: 'third.csv', type: 'CSV', description: '', notesUri: '' };
+    DdiXmlDocument.updateFile(state, thirdFile, 'name');
+    const output = DdiXmlDocument.serialize(state);
+    assert((output.match(/<fileDscr\b/g) || []).length === 3, 'the new fileDscr was not added');
+    includes(output, 'custom-file-attribute="retain"');
+    includes(output, '<fileCont>Second file description</fileCont>');
+    includes(output, '<fileName>third.csv</fileName>');
+    assert(output.indexOf('<fileName>third.csv</fileName>') < output.indexOf('<dataDscr/>'), 'the new fileDscr was not inserted before dataDscr');
+  });
+
+  test('created nodes follow DDI 2.6 parent order', () => {
+    const state = DdiXmlDocument.parse('<codeBook xmlns="ddi:codebook:2_6" version="2.6"><stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation></stdyDscr></codeBook>');
+    DdiXmlDocument.updateField(state, 'docTitle', 'Document');
+    DdiXmlDocument.updateField(state, 'fileDescription', 'A file');
+    const output = DdiXmlDocument.serialize(state);
+    assert(output.indexOf('<docDscr>') < output.indexOf('<stdyDscr>'), 'docDscr was not inserted before stdyDscr');
+    assert(output.indexOf('<stdyDscr>') < output.indexOf('<fileDscr>'), 'fileDscr was not inserted after stdyDscr');
+  });
+
+  test('malformed XML is rejected', () => {
+    let threw = false;
+    try { DdiXmlDocument.parse('<codeBook><stdyDscr></codeBook>'); } catch (error) { threw = true; }
+    assert(threw, 'malformed XML did not throw');
+  });
+
+  test('documents outside DDI-Codebook 2.6 are preserved but not identified as 2.6', () => {
+    const state = DdiXmlDocument.parse('<codeBook version="2.5"><stdyDscr><citation><titlStmt><titl>Older study</titl></titlStmt></citation></stdyDscr></codeBook>');
+    assert(!state.isDdi26, 'a non-2.6 document was identified as DDI 2.6');
+    includes(DdiXmlDocument.serialize(state), '<titl>Older study</titl>');
+  });
+
+  document.querySelector('#results').textContent = results.join('\n');
+  if (results.some(result => result.startsWith('FAIL'))) throw new Error('DDI XML preservation tests failed.');
+</script>
+</html>
