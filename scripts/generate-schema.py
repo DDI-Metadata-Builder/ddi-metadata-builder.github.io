@@ -69,6 +69,7 @@ class SchemaCompiler:
         self.global_elements: dict[tuple[str, str], tuple[SchemaSource, ET.Element]] = {}
         self.complex_types: dict[tuple[str, str], tuple[SchemaSource, ET.Element]] = {}
         self.simple_types: dict[tuple[str, str], tuple[SchemaSource, ET.Element]] = {}
+        self.model_groups: dict[tuple[str, str], tuple[SchemaSource, ET.Element]] = {}
         self.attribute_groups: dict[tuple[str, str], tuple[SchemaSource, ET.Element]] = {}
         self.global_attributes: dict[tuple[str, str], tuple[SchemaSource, ET.Element]] = {}
         self._type_cache: dict[tuple[str, str], dict[str, Any]] = {}
@@ -110,6 +111,8 @@ class SchemaCompiler:
                     self.complex_types[key] = (source, declaration)
                 elif declaration.tag == XSD_TAG("simpleType"):
                     self.simple_types[key] = (source, declaration)
+                elif declaration.tag == XSD_TAG("group"):
+                    self.model_groups[key] = (source, declaration)
                 elif declaration.tag == XSD_TAG("attributeGroup"):
                     self.attribute_groups[key] = (source, declaration)
                 elif declaration.tag == XSD_TAG("attribute"):
@@ -184,6 +187,15 @@ class SchemaCompiler:
                 "minOccurs": minimum,
                 "maxOccurs": maximum,
             }
+        # PHRASE contains the DDI ExtLink and Link elements used in notes.
+        # Other referenced groups remain as before until their expansion is reviewed.
+        if node.tag == XSD_TAG("group") and node.get("ref"):
+            key = source.resolve_qname(node.get("ref"))
+            if key and key[1] == "PHRASE" and key in self.model_groups:
+                group_source, declaration = self.model_groups[key]
+                children = [self.particle(group_source, child) for child in declaration]
+                return {"kind": "group", "minOccurs": minimum, "maxOccurs": maximum,
+                        "children": [child for child in children if child is not None]}
         kind = node.tag.rsplit("}", 1)[-1]
         children = [self.particle(source, child) for child in node]
         children = [child for child in children if child is not None]

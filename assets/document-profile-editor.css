@@ -1,0 +1,126 @@
+#document-legacy{display:none}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-instance-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:12px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-instance-head h3{margin:0;font-size:15px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section>summary{cursor:pointer;display:block;position:relative;list-style:none;padding-left:38px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section>summary::-webkit-details-marker{display:none}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section>summary::before{content:"";position:absolute;left:17px;top:20px;width:7px;height:7px;border-right:1.75px solid currentColor;border-bottom:1.75px solid currentColor;color:#63768d;transform:rotate(-45deg);transition:transform .18s ease}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section[open]>summary::before{transform:rotate(45deg);top:18px}
+@media (prefers-reduced-motion:reduce){:is(#document-profile,#study-profile,.remaining-profile) .doc-section>summary::before{transition:none}}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section>summary h3{display:inline}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section-body{padding:16px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-field-group+.doc-field-group{margin-top:16px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-entry{display:flex;flex-direction:column;gap:6px;min-width:0}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-entry+.doc-entry{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-entry>.title-label-row>label{font-size:12px;font-weight:750}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-entry-actions{display:inline-flex;align-items:center;gap:10px}
+:is(#document-profile,#study-profile,.remaining-profile) .title-language label{font-size:11px;font-weight:400;color:var(--muted)}
+:is(#document-profile,#study-profile,.remaining-profile) .title-language input{width:5ch;padding:3px 5px;font-size:12px;border:1px solid #cbd5e1;border-radius:6px;color:var(--ink)}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-remove{display:inline-flex;align-items:center;justify-content:center;padding:5px}
+:is(#document-profile,#study-profile,.remaining-profile) button:disabled{opacity:.45;cursor:not-allowed}
+:is(#document-profile,#study-profile,.remaining-profile) .add{margin:10px 0 0}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-container+.doc-container{border-top:1px solid var(--line);margin-top:16px;padding-top:16px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-container h4{font-size:13px;margin:0 0 8px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-container>.path{display:block;margin-bottom:10px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-instance+.doc-instance{border-top:1px solid var(--line);margin-top:20px;padding-top:20px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-inputs .doc-value-label{font-size:11px;color:var(--muted);font-weight:400}
+:is(#document-profile,#study-profile,.remaining-profile) input[readonly],:is(#document-profile,#study-profile,.remaining-profile) textarea[readonly]{background:#f4f6fa}
+:is(#document-profile,#study-profile,.remaining-profile) .path{overflow-wrap:anywhere}
+@media(max-width:640px){:is(#document-profile,#study-profile,.remaining-profile) .doc-inputs{grid-template-columns:1fr}}
+
+/* Keep the element label and attribute labels in the same grid row. */
+:is(#document-profile,#study-profile,.remaining-profile) .doc-inputs{align-items:end}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-inputs>.field{min-width:0}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-inputs>.field>label,:is(#document-profile,#study-profile,.remaining-profile) .doc-inputs>.field>.title-label-row{min-height:26px;display:flex;align-items:center}
+
+/* Stable group colours, independent of heading siblings or mode visibility. */
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section[data-doc-tone="blue"]{border-color:#d7e5fa}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section[data-doc-tone="blue"]>.section-head{background:#f5f9ff;border-left:4px solid var(--blue)}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section[data-doc-tone="aqua"]{border-color:#d3ece8}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section[data-doc-tone="aqua"]>.section-head{background:#f3fbf9;border-left:4px solid var(--aqua)}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section[data-doc-tone="purple"]{border-color:#e3dcf8}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-section[data-doc-tone="purple"]>.section-head{background:#faf8ff;border-left:4px solid var(--purple)}
+
+/* Study uses the same component template; its former form is a compatibility adapter. */
+#study-basic{display:none}
+:is(#study-profile,.remaining-profile) .profile-nested{margin-top:12px;padding-left:12px;border-left:1px solid var(--line)}
+:is(#study-profile,.remaining-profile) .profile-block{min-width:0}
+:is(#study-profile,.remaining-profile) .profile-block>.add{margin-bottom:16px}
+:is(#study-profile,.remaining-profile) .profile-leaf+.profile-leaf{margin-top:16px}
+:is(#study-profile,.remaining-profile) .doc-section-body>.profile-block+.profile-block{margin-top:16px}
+:is(#document-profile,#study-profile,.remaining-profile) .doc-inputs>.field{justify-content:flex-start}
+:is(#study-profile,.remaining-profile) .doc-inputs select{min-width:0}
+:is(#study-profile,.remaining-profile) .profile-section-heading{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;width:calc(100% - 20px);vertical-align:middle}
+:is(#study-profile,.remaining-profile) .doc-section-body>.path{display:block;margin-bottom:12px}
+:is(#study-profile,.remaining-profile) .profile-section-heading h3{margin:0}
+/* Share label/input tracks so multiline values and wrapped labels stay aligned. */
+:is(#study-profile,.remaining-profile) .doc-inputs{align-items:stretch}
+:is(#study-profile,.remaining-profile) .doc-inputs>.field{display:grid;grid-template-rows:subgrid;grid-row:span 2;align-items:start}
+:is(#study-profile,.remaining-profile) .doc-inputs>.field>input,:is(#study-profile,.remaining-profile) .doc-inputs>.field>textarea,:is(#study-profile,.remaining-profile) .doc-inputs>.field>select{grid-row:2}
+
+/* Flat sections follow docDscr; nested repeat scopes use lightweight headings. */
+:is(#study-profile,.remaining-profile) .profile-subsection{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+:is(#study-profile,.remaining-profile) .profile-subsection h4,:is(#study-profile,.remaining-profile) .profile-repeat-heading h4{margin:0 0 10px;font-size:13px}
+:is(#study-profile,.remaining-profile) .profile-subsection>.profile-block+.profile-block{margin-top:16px}
+:is(#study-profile,.remaining-profile) .profile-repeat-heading{margin-bottom:12px}
+:is(#study-profile,.remaining-profile) .doc-section-body>.doc-entry{margin-top:16px}
+:is(#study-profile,.remaining-profile) .profile-transparent>.profile-block>.add{margin-bottom:16px}
+:is(#study-profile,.remaining-profile) .doc-section-body .profile-block>.add{margin-bottom:0}
+:is(#study-profile,.remaining-profile) .doc-inputs>.field{grid-template-columns:minmax(0,1fr);justify-content:stretch}
+:is(#study-profile,.remaining-profile) .doc-inputs{row-gap:5px}
+:is(#study-profile,.remaining-profile) .doc-inputs>.field:has(>input:first-child),:is(#study-profile,.remaining-profile) .doc-inputs>.field:has(>textarea:first-child){grid-row:span 1;grid-template-rows:auto}
+:is(#study-profile,.remaining-profile) .doc-inputs>.field>input:first-child,:is(#study-profile,.remaining-profile) .doc-inputs>.field>textarea:first-child{grid-row:1}
+
+:is(#study-profile,.remaining-profile) .doc-inputs{grid-template-columns:repeat(2,minmax(0,1fr))}
+:is(#study-profile,.remaining-profile) .doc-inputs:has(>.field:only-child){grid-template-columns:minmax(0,1fr)}
+:is(#study-profile,.remaining-profile) .doc-inputs>.field:nth-child(n+3):last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:640px){:is(#study-profile,.remaining-profile) .doc-inputs{grid-template-columns:minmax(0,1fr)}:is(#study-profile,.remaining-profile) .doc-inputs>.field{grid-column:1}}
+
+/* Descriptions reuse the existing section subtitle typography. */
+:is(#document-profile,#study-profile,.remaining-profile) .profile-description{font-size:12px;color:var(--muted);font-weight:400;margin:5px 0 12px;line-height:1.5}
+:is(#document-profile,#study-profile,.remaining-profile) summary .profile-description{margin:5px 0 0}
+.remaining-profile .doc-instance-head h4{margin:0;font-size:14px}
+.remaining-profile .doc-instance-head .profile-description{margin-bottom:0}
+.remaining-profile .profile-repeat+.profile-repeat{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.remaining-profile .profile-repeat>.path{display:block;margin:8px 0}
+.remaining-profile .doc-section-body>.doc-field-group+.doc-field-group{margin-top:16px}
+.remaining-profile .doc-instance>.doc-field-group{margin:16px 0}
+#file-legacy,#data-legacy{display:none}
+
+/* Shared metadata template: attribute names sit at the top right of their own controls. */
+:is(#document-profile,#study-profile,.remaining-profile) .profile-attribute-label{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+:is(#document-profile,#study-profile,.remaining-profile) .title-label-row>.profile-attribute-label{flex:1}
+:is(#document-profile,#study-profile,.remaining-profile) .profile-attribute-hint{margin:0 0 0 auto;font:11px/1.4 ui-monospace,SFMono-Regular,monospace;font-weight:400;color:#315f9a;text-align:right;overflow-wrap:anywhere;min-width:0}
+:is(#document-profile,#study-profile,.remaining-profile) .title-language label{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+:is(#document-profile,#study-profile,.remaining-profile) .title-language .profile-language-hint{margin:0}
+
+:is(#document-profile,#study-profile,.remaining-profile) .doc-instance-head:has(+.profile-description){margin-bottom:0}
+
+#data-profile .category-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+#data-profile .category-fields>.doc-field-group{min-width:0;margin:0}
+@media(max-width:640px){#data-profile .category-fields{grid-template-columns:minmax(0,1fr)}}
+
+#file-profile .file-instance,#data-profile .variable-instance{border:1px solid var(--line);border-radius:10px;padding:16px;margin:0 0 16px;background:#fff}
+#file-profile .file-instance+.file-instance,#data-profile .variable-instance+.variable-instance{border-top:1px solid var(--line);margin-top:16px;padding-top:16px}
+#file-profile .file-instance>.doc-section:last-child,#data-profile .variable-instance>.doc-section:last-child{margin-bottom:0}
+
+/* A variable is the primary card; its sections form the next level. */
+:is(#data-profile .variable-instance,#file-profile .file-instance){padding:0;overflow:hidden}
+:is(#data-profile .variable-instance+.variable-instance,#file-profile .file-instance+.file-instance){padding-top:0}
+:is(#data-profile .variable-instance-body,#file-profile .file-instance-body){padding:16px}
+:is(#data-profile .variable-instance-body,#file-profile .file-instance-body)>.doc-section{border:1px solid var(--line);border-radius:8px;margin-bottom:12px}
+:is(#data-profile .variable-instance-body,#file-profile .file-instance-body)>.doc-section>.section-head{background:#f8fafc;border-left:0;padding-top:12px;padding-bottom:12px}
+:is(#data-profile .variable-instance-body,#file-profile .file-instance-body)>.doc-section>.section-head h3{font-size:13px}
+:is(#data-profile .variable-instance-body,#file-profile .file-instance-body)>.doc-section>.section-head::before{top:18px}
+:is(#data-profile .variable-instance-body,#file-profile .file-instance-body)>.doc-section[open]>.section-head::before{top:16px}
+:is(#data-profile .variable-instance-body,#file-profile .file-instance-body)>.doc-section:last-child{margin-bottom:0}
+
+:is(#data-profile .variable-instance,#file-profile .file-instance)[data-doc-tone="aqua"]{border-color:#d3ece8}
+:is(#data-profile .variable-instance,#file-profile .file-instance)[data-doc-tone="purple"]{border-color:#e3dcf8}
+:is(#data-profile .variable-instance,#file-profile .file-instance)[data-doc-tone="blue"]{border-color:#d7e5fa}
+
+#data-profile .variable-info-top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;margin-bottom:16px}
+#data-profile .variable-info-top>.field{min-width:0}
+#data-profile .variable-info-top>.field>label,#data-profile .variable-info-top .title-label-row,#data-profile .category-fields .title-label-row{min-height:26px;display:flex;align-items:center}
+#data-profile .category-fields .doc-entry>.title-label-row{min-height:26px}
+@media(max-width:640px){#data-profile .variable-info-top{grid-template-columns:minmax(0,1fr)}}

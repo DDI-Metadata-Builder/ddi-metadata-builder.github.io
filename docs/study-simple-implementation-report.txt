@@ -1,0 +1,70 @@
+Study Description Simple Mode — implementation report
+
+Scope
+Mode assignment update: at the user’s request, the 49-field profile is now shown in Comprehensive and the complete former 22-field Comprehensive form is shown in Simple. Only the Study Description views are swapped; other sections retain their original mode behavior.
+The final UI follows File Description: shared section headers and two-column fields, numbered repeat cards with right-aligned Remove controls, and Add below each repeat group. Less-used fields share an Additional fields expansion rather than individual nested disclosure cards.
+The Study Description Simple interface now exposes the requested 49 principal fields in six groups. The existing Comprehensive field inventory and the other main sections remain in place. Studio requirements are separate from schema cardinality; only Study title is marked Required in this profile. SHOULD/MAY remain machine-readable without UI badges.
+
+Changed application files
+- index.html: separate Simple/Comprehensive study views; shared XML state; bidirectional field synchronization; profile-validation message; lossless XML payload in the existing JSON export envelope.
+- assets/study-simple-profile.json and .js: 49 full-path profile entries, labels, widgets, preferred vocabularies, selected attributes, requirements and element-name-level empirical evidence. The JavaScript wrapper supports file:// use without fetching JSON.
+- assets/study-profile-editor.js and .css: schema-aware repeating cards and parent groups, language/attribute panels, nested concepts/citations, date roles and partial dates, ordering, removal constraints, documentation links, draft-only blank optional fields, and preservation notices.
+- assets/ddi-xml-document.js: bindings remain intact; study description text edits retain supporting XML child nodes instead of replacing their content.
+- assets/ddi-schema-tools.js: effective maximum includes enclosing repeated particles; repeated-choice members do not incorrectly trigger sequence errors; xsi:schemaLocation is recognized as an XML Schema instance attribute.
+- scripts/generate-study-profile.py: reproducible profile generation and schema-path/attribute verification.
+- scripts/audit-study-profile.py and docs/study-profile-schema-audit.json: context-by-context rules, schema source checksums, and attribute audit for every principal field.
+- tests/study-profile-tests.html/.js, tests/study-integration-tests.html/.js, tests/test_study_profile.py, tests/fixtures/study-profile-generated.json: new automated coverage and actual browser-generated XML specimens.
+- Existing browser-test HTML pages: cache-versioned references to changed shared modules. No original test assertions removed.
+
+Implemented paths (relative to /codeBook/stdyDscr)
+A. citation/titlStmt/{titl,subTitl,altTitl,parTitl,IDNo}; citation/rspStmt/{AuthEnty,othId}; citation/prodStmt/{producer,prodDate,prodPlac,fundAg,grantNo,copyright}; citation/distStmt/{distrbtr,contact,depositr,depDate,distDate}; citation/serStmt/{serName,serInfo}; citation/verStmt/version; citation/{biblCit,holdings}.
+B. stdyInfo/subject/{keyword,topcClas}; stdyInfo/abstract; stdyInfo/sumDscr/{timePrd,collDate,nation,geogCover,geogUnit,anlyUnit,universe,dataKind}.
+C. method/dataColl/{timeMeth,dataCollector,sampProc,collMode}; method/dataColl/sources/dataSrc.
+D. dataAccs/{typeOfAccess,license,notes}; dataAccs/useStmt/{restrctn,citReq,conditions}.
+E. othrStdyMat/{relPubl,relStdy,relMat}.
+F. notes.
+Supporting structures: concept under the schema-permitted analysis/method/data-kind fields; citation/titlStmt/{titl,IDNo}, citation/biblCit, citation/distStmt/distDate and citation/holdings under each related-resource element; serStmt URI/language attributes. These support the selected fields rather than adding unrelated principal metadata.
+
+Verified attributes and occurrences
+Every path edge, selected attribute and principal-field repetition is verified against the complete local codebook.xsd and its imports/includes. The audit JSON records the exact parent context, particle groups, effective maximum, attribute type, enumeration, default/fixed/use information where present in generated schema metadata. All selected principal elements can repeat within their applicable parent except titl, which is 1..1 within titlStmt. Structural parent limits remain independent: for example, titlStmt/rspStmt/prodStmt/distStmt are single within a citation, while serStmt/verStmt can repeat. Imported repeated citation, stdyInfo, sumDscr, method, dataAccs, useStmt and other parent instances stay separate.
+Agent metadata uses agentIdentifier, typeOfAgentIdentifier, isPersistentIdentifier and agentType where permitted for each element. XML language supports inheritance by omitting the local override. Date attributes are strings in these selected declarations, so year/year-month/full-date text is preserved; precision is represented by the entered value, never an invented XML attribute. Country codes use nation/@abbr. Universe uses I/E. Licence type uses data/metadata; scope uses study/question. No extra enumeration values are invented.
+
+Differences from the supplied proposal and external profile
+1. Final local DDI 2.6 vocabulary attributes are vocabInstanceURI and vocabInstanceCodeTerm, not vocabularyInstanceURI/vocabularyInstanceCode. The UI stores vocabulary identity and concept identity separately with the final names.
+2. The schema spelling for agentType is organization (or individual), not organisation.
+3. CESSDA's cited profile includes legacy personalID/typeOfPersonalID. New metadata uses the final 2.6 agent attributes. Imported legacy attributes are preserved and surfaced as additional imported attributes; no speculative migration is performed.
+4. A concept or related citation occurs inside a repeatable choice. Its effective maximum is unbounded, despite the immediate leaf particle having maxOccurs=1. The application now accounts for the enclosing group.
+5. Structured related citations may be used for relPubl, relStdy and relMat under the local XSD. Creating one supplies its required titlStmt/titl structure and reports an empty title as a contextual Studio-profile error. Plain references need no nested citation.
+6. CESSDA has additional repository requirements (for example PID, language and distributor rules). Those are not silently imposed as Studio or XSD requirements.
+7. Usage statistics remain element-name-level, exactly as supplied in the request. Notes at different paths share that statistic. Holdings usage is not represented as measured URI-attribute usage. Unreported typeOfAccess/license usage is null, not zero.
+
+Preservation and compatibility
+Simple and Comprehensive operate on the same retained XML document. Editing one occurrence leaves other instances, attributes and sections intact. Unsupported study elements remain in the XML and trigger a preservation notice. Formatted/mixed content beyond the Simple text editor's safe representation is shown read-only, with editable attributes and a pointer to the Comprehensive XML editor. Structured concepts and citations remain associated with their parent and language. Blank UI drafts do not enter exported XML; clearing newly added optional data prunes newly created empty optional ancestors.
+JSON export keeps existing ddiCodebook/files/variables keys and adds preservedXml so repeats, mixed content and non-profile content survive a Studio JSON roundtrip. Legacy Studio JSON remains accepted. This is not a custom importer for every external repository's JSON format.
+DDI 2.5 import is retained with its original namespace/version. Simple mode explains that it is not editable as a 2.6 profile without migration; Comprehensive inspection remains available. No unsupported automatic migration is claimed.
+
+Validation and test results
+- 23 browser profile/editor tests passed (including all fields, agents, identifiers, parallel titles, vocabularies, concepts, dates, repeated summaries, licences, related citations, ordering, clearing/re-entry, mixed-content preservation, language/boolean values, invalid attributes and documentation links).
+- 9 browser application integration tests passed (including the mode swap and other-section visibility): live XML, both directions of mode synchronization, XML/JSON preservation, nested concepts, document/file/variable workflows, example reset and separate profile validation.
+- Existing browser roundtrip tests: 7 passed. Existing schema-tools browser tests: 4 passed.
+- Python unittest discovery: 11 tests passed, including original schema generation tests and new full-XSD tests. Subtests verify all 49 principal paths/attribute sets and cardinalities. All 16 browser-generated XML specimens passed lxml XMLSchema validation against the complete local 2.6 schema. Negative tests reject wrong ordering, missing contextual titles, obsolete attributes and invalid enumerations.
+- Inline JavaScript/module syntax checks passed. Desktop visual review completed; current screenshot is study-simple-preview.jpg.
+The browser's Validate XML action remains explicitly a schema-aware structural check, not a standards-complete W3C validator. Full XSD validation was performed in development with lxml. Studio-profile feedback is separate; repository-specific validation explicitly says it was not performed.
+
+Remaining verification limits
+No Harvard Dataverse XML example or UK Data Service JSON example was present in the supplied attachment/workspace, so those named-source imports were not claimed as tested. Synthetic representative fixtures test equivalent structures. No independent ODF implementation or ODF-specific sample was found; existing document/file/variable workflows were regression-tested, but an ODF-specific end-to-end pass cannot be claimed. The empirical paper statistics were supplied by the user; its DOI endpoint was inaccessible during reference checking. The CESSDA profile was accessible and compared for the noted differences. No unresolved path/attribute/cardinality conflict remains for the selected 49 principal fields. Full in-browser XSD validation, repository-specific conformance and automatic legacy migration remain outside the implementation.
+
+Reproduce
+1. python3 scripts/generate-schema.py --check
+2. python3 scripts/generate-study-profile.py
+3. python3 scripts/audit-study-profile.py
+4. Open tests/study-profile-tests.html and click Run tests. Save the Generated XML fixtures JSON to tests/fixtures/study-profile-generated.json when regenerating specimens.
+5. Open tests/study-integration-tests.html and click Run integration tests once its application iframe is loaded.
+6. Open tests/roundtrip-tests.html and tests/schema-tools-tests.html.
+7. python3 -m unittest discover -s tests -p 'test_*.py' -v (requires lxml for full-XSD tests).
+All application processing stays browser-local; publishing remains compatible with GitHub Pages.
+
+References
+Local authority: ddi-c_2-6_2026-04-15/schemas/codebook.xsd and its local dependencies.
+CESSDA: https://cmv.cessda.eu/profiles/cdc/ddi-2.6/2.1.0/profile.html
+Empirical source named in request: https://doi.org/10.29173/iq1116

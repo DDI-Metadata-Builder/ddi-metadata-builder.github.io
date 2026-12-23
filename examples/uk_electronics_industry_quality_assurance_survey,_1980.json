@@ -1,0 +1,217 @@
+{
+  "id": "957780a85e9f16733a60b7d29c81bc30bcb99b0c82df01722590b0c7fd608550",
+  "abstract": "<P>Abstract copyright UK Data Service and data collection copyright owner.</P><br>To determine, from an analysis of the recorded opinions of senior executives in the industry, the relative importance of quality and reliability.<br><B>Main Topics</B>:<BR><br>Attitudinal/Behavioural Questions<br>\nThe importance of quality and reliability vis-a-vis other issues was determined by including these in a comprehensive list of management variables on which executives were invited to give an assessment of the relative strengths and weaknesses of their own companies and their principal foreign competitors.<br>\nBackground Variables<br>\nSize of firms, types of product, value of sales, business trends, export markets, foreign competition, etc.",
+  "classifications": [
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "Trade, industry and markets"
+    },
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "Business/industrial management and organisation"
+    }
+  ],
+  "code": "UKDS",
+  "creators": [
+    {
+      "name": "Morrison, S. J., University of Hull, Department of Operational Research"
+    }
+  ],
+  "dataAccess": "Restricted",
+  "dataAccessFreeTexts": [
+    "<p>The Data Collection is available to UK Data Service registered users subject to the <a href=\"https://ukdataservice.ac.uk/app/uploads/cd137-enduserlicence.pdf\" target=\"_blank\">End User Licence Agreement</a>.</p><p>Commercial use of the data requires approval from the data owner or their nominee. The UK Data Service will contact you.</p>"
+  ],
+  "dataCollectionPeriodStartdate": "1980-07-01T00:00:00Z",
+  "dataCollectionPeriodEnddate": "1980-09-01T00:00:00Z",
+  "dataCollectionYear": 1980,
+  "dataCollectionFreeTexts": [
+    {
+      "dataCollectionFreeText": "July 1980 - September 1980",
+      "event": "single"
+    },
+    {
+      "dataCollectionFreeText": "01 July 1980",
+      "event": "start"
+    },
+    {
+      "dataCollectionFreeText": "01 September 1980",
+      "event": "end"
+    }
+  ],
+  "fileLanguages": [],
+  "keywords": [
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/a0291361-f2bb-4a21-b217-05156e04253e",
+      "id": "",
+      "term": "BUSINESSES"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/89f80731-2537-45dd-8e0a-332aedceee9c",
+      "id": "",
+      "term": "COMPANIES"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/00000000-0000-0000-0000-000000000000",
+      "id": "",
+      "term": "ELECTRONIC ENGINEERING"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/61280523-3a6b-4921-855d-e5dbf3af119e",
+      "id": "",
+      "term": "ELECTRONIC EQUIPMENT"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/00000000-0000-0000-0000-000000000000",
+      "id": "",
+      "term": "ELECTRONICS INDUSTRY"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/28804e49-3317-48c8-9384-952a47f42703",
+      "id": "",
+      "term": "EXPORTS AND IMPORTS"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/9ff1cf99-3121-4956-8758-c14a35589d26",
+      "id": "",
+      "term": "INTERNATIONAL COMPETITION"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/dda0b7e2-ce73-4010-8ab4-ec8a0ba63c8e",
+      "id": "",
+      "term": "MARKETING"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/8edc6856-b8ed-4d33-b7d2-ec1fec0c4caa",
+      "id": "",
+      "term": "MARKETS (ECONOMICS)"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/debb168f-2f44-412c-900f-bfcf5a74e847",
+      "id": "",
+      "term": "PRODUCTION"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/fa914982-39df-4583-b259-993d4dc719b2",
+      "id": "",
+      "term": "QUALITY CONTROL"
+    },
+    {
+      "vocab": "ELSST",
+      "vocabUri": "https://elsst.cessda.eu/id/5cb95279-0017-43fb-9135-69b2e9023255",
+      "id": "",
+      "term": "SUPPLY AND DEMAND"
+    }
+  ],
+  "pidStudies": [
+    {
+      "agency": "UKDA",
+      "pid": "1749"
+    },
+    {
+      "agency": "DOI",
+      "pid": "10.5255/UKDA-SN-1749-1"
+    }
+  ],
+  "publicationYear": "1982-01-01T00:00:00Z",
+  "publisher": {
+    "abbr": "Publisher not specified",
+    "publisher": "UK Data Service"
+  },
+  "publisherFilter": {
+    "abbr": "UKDS",
+    "publisher": "UK Data Service"
+  },
+  "relatedPublications": [
+    {
+      "title": "Morrison, S. (1981) <i>International comparative quality assurance: : a pilot study</i> [Research report], : Univ. of Hull Dept. of operational Research.",
+      "holdings": [],
+      "publicationDate": ""
+    },
+    {
+      "title": "Morrison, S. (1981) 'The importance of quality and reliability'<i></i>",
+      "holdings": [],
+      "publicationDate": ""
+    }
+  ],
+  "studyAreaCountries": [
+    {
+      "country": "United Kingdom"
+    }
+  ],
+  "studyNumber": "1749",
+  "studyUrl": "http://doi.org/10.5255/UKDA-SN-1749-1",
+  "typeOfModeOfCollections": [
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "Postal survey"
+    }
+  ],
+  "titleStudy": "UK Electronics Industry Quality Assurance Survey, 1980",
+  "typeOfTimeMethods": [
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "Cross-sectional (one-time) study"
+    }
+  ],
+  "typeOfSamplingProcedures": [
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "No sampling (total universe)"
+    }
+  ],
+  "unitTypes": [
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "Institutions/organisations"
+    },
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "National"
+    },
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "Electronics industry"
+    },
+    {
+      "vocab": "",
+      "vocabUri": "",
+      "id": "",
+      "term": "Firms"
+    }
+  ],
+  "universe": {
+    "inclusion": "Firms in the electronics industry in the United Kingdom"
+  },
+  "lastModified": "2024-11-28T07:21:36Z",
+  "langAvailableIn": [
+    "en"
+  ],
+  "studyXmlSourceUrl": "https://oai.ukdataservice.ac.uk:8443/oai/provider?verb=GetRecord&identifier=1749&metadataPrefix=ddi"
+}

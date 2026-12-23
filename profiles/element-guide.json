@@ -1,0 +1,379 @@
+{
+  "DOC01": {
+    "description": "The name of the metadata document or codebook itself.",
+    "use": "Distinguishes the documentation from the study it describes."
+  },
+  "DOC02": {
+    "description": "An additional or more specific title for the metadata document.",
+    "use": "Adds context when the main document title is too broad."
+  },
+  "DOC03": {
+    "description": "An identifier assigned to the metadata document, optionally with its issuing agency.",
+    "use": "Helps catalogues identify a particular documentation record."
+  },
+  "DOC04": {
+    "description": "The person or organisation responsible for writing the metadata document.",
+    "use": "Makes the documentation's authorship and responsibility visible."
+  },
+  "DOC05": {
+    "description": "The organisation or person who produced the metadata document.",
+    "use": "Records who prepared or published the documentation."
+  },
+  "DOC06": {
+    "description": "When the metadata document was produced; its date attribute can carry a structured date.",
+    "use": "Helps establish the age of the documentation."
+  },
+  "DOC07": {
+    "description": "The place where the metadata document was produced.",
+    "use": "Adds publication context to a documentary citation."
+  },
+  "DOC08": {
+    "description": "The person or organisation distributing the metadata document.",
+    "use": "Shows where the codebook or metadata can be obtained."
+  },
+  "DOC09": {
+    "description": "When the metadata document was made available.",
+    "use": "Helps users identify the date of the available documentation."
+  },
+  "DOC10": {
+    "description": "A contact for questions about distribution of the metadata document.",
+    "use": "Gives users a route for requesting documentation or help."
+  },
+  "DOC11": {
+    "description": "A version label and optional date for the metadata document.",
+    "use": "Distinguishes revisions of a codebook or metadata record."
+  },
+  "DOC12": {
+    "description": "A formatted citation for the metadata document.",
+    "use": "Helps users cite the documentation itself consistently."
+  },
+  "STD01": {
+    "description": "The title of the study or dataset being described.",
+    "use": "Identifies the research resource, separately from its metadata document."
+  },
+  "STD02": {
+    "description": "A study title in another language or parallel form.",
+    "use": "Supports discovery and citation across languages."
+  },
+  "STD03": {
+    "description": "An identifier for the study, such as a repository identifier or DOI.",
+    "use": "Connects the description to the intended research resource."
+  },
+  "STD04": {
+    "description": "A person or organisation responsible for creating the study.",
+    "use": "Records who should be credited for the research resource."
+  },
+  "STD05": {
+    "description": "A person or organisation that produced the study or dataset.",
+    "use": "Identifies responsibility for preparing the research resource."
+  },
+  "STD06": {
+    "description": "When the study or dataset was produced.",
+    "use": "Places the production of the resource in time."
+  },
+  "STD07": {
+    "description": "Where the study or dataset was produced.",
+    "use": "Adds context to the study citation."
+  },
+  "STD08": {
+    "description": "A grant or award number associated with producing the study.",
+    "use": "Connects a research resource to its funding record."
+  },
+  "STD09": {
+    "description": "The organisation or person publishing or distributing the study.",
+    "use": "Helps users identify a source for the research resource."
+  },
+  "STD10": {
+    "description": "When the study or dataset was published or distributed.",
+    "use": "Helps distinguish the release date from collection and production dates."
+  },
+  "STD11": {
+    "description": "A person or organisation to contact about the study.",
+    "use": "Gives users a point of contact for research questions or access."
+  },
+  "STD12": {
+    "description": "The person or organisation that deposited the study with a repository.",
+    "use": "Records the handover of the research resource to an archive."
+  },
+  "STD13": {
+    "description": "A URL or URI pointing to the study's landing page.",
+    "use": "Gives users a direct route to the resource and its catalogue record."
+  },
+  "STD14": {
+    "description": "The name of a series to which the study belongs.",
+    "use": "Groups related studies, waves or releases under a shared series."
+  },
+  "STD15": {
+    "description": "A description of the series containing the study.",
+    "use": "Explains how a study relates to a wider collection or programme."
+  },
+  "STD16": {
+    "description": "A URI attached to the study's series statement.",
+    "use": "Links the series description to an external series page or identifier."
+  },
+  "STD17": {
+    "description": "A word or short phrase describing a subject of the study.",
+    "use": "Supports topic-based search and discovery."
+  },
+  "STD18": {
+    "description": "A subject classification or topic assigned to the study.",
+    "use": "Supports browsing with a thematic classification or vocabulary."
+  },
+  "STD19": {
+    "description": "A concise account of the study's purpose, content or scope.",
+    "use": "Lets users judge relevance before examining the full dataset."
+  },
+  "STD20": {
+    "description": "The period that the data describe, such as the years covered by observations.",
+    "use": "Distinguishes the time represented by the data from when they were collected."
+  },
+  "STD21": {
+    "description": "The period when the data were collected.",
+    "use": "Helps users place the collection process in time."
+  },
+  "STD22": {
+    "description": "A country covered by the study.",
+    "use": "Supports geographic discovery and interpretation of coverage."
+  },
+  "STD23": {
+    "description": "The entity analysed, such as a person, household or organisation.",
+    "use": "Clarifies what each observation or analysis unit represents."
+  },
+  "STD24": {
+    "description": "A controlled-vocabulary concept identifying the unit of analysis.",
+    "use": "Makes units of analysis more consistent across descriptions."
+  },
+  "STD25": {
+    "description": "The population or other set of units to which the study refers.",
+    "use": "Helps users understand who or what is included in the study."
+  },
+  "STD26": {
+    "description": "The general kind of data, such as survey data or administrative records.",
+    "use": "Helps users assess the form and origin of the data."
+  },
+  "STD27": {
+    "description": "A controlled-vocabulary concept specifying the kind of data.",
+    "use": "Supports consistent comparison and discovery across datasets."
+  },
+  "STD28": {
+    "description": "The time design of the study, such as cross-sectional or longitudinal.",
+    "use": "Helps users understand how observations relate across time."
+  },
+  "STD29": {
+    "description": "A controlled-vocabulary concept identifying the study's time method.",
+    "use": "Supports consistent description of temporal research designs."
+  },
+  "STD30": {
+    "description": "The person or organisation that collected the data.",
+    "use": "Records responsibility for carrying out data collection."
+  },
+  "STD31": {
+    "description": "How the sample was selected from the target population.",
+    "use": "Helps users assess how participants or units were chosen."
+  },
+  "STD32": {
+    "description": "A controlled-vocabulary concept identifying the sampling procedure.",
+    "use": "Makes sampling methods easier to compare across studies."
+  },
+  "STD33": {
+    "description": "How information was collected, such as an interview or web questionnaire.",
+    "use": "Helps users assess how responses or observations were obtained."
+  },
+  "STD34": {
+    "description": "A controlled-vocabulary concept identifying the collection mode.",
+    "use": "Supports consistent comparison of collection methods."
+  },
+  "STD35": {
+    "description": "A description or classification of how access to the data is provided.",
+    "use": "Helps users understand whether and how they can obtain the data."
+  },
+  "STD45": {
+    "description": "A licence governing the data or metadata, optionally linked to its full terms.",
+    "use": "Makes reuse permissions and the scope of a licence easier to identify.",
+    "profileNote": "The profile selects dataAccs/license for new licence metadata and preserves legacy notes on import."
+  },
+  "STD36": {
+    "description": "Restrictions that limit who may access or use the data.",
+    "use": "Helps users identify access conditions before applying or reusing data."
+  },
+  "STD37": {
+    "description": "Conditions that users must observe when using the data.",
+    "use": "Communicates terms attached to responsible use."
+  },
+  "STD38": {
+    "description": "Additional notes about accessing or using the data.",
+    "use": "Captures access information that does not fit the other selected fields."
+  },
+  "STD39": {
+    "description": "The title of a publication related to the study, inside its structured citation.",
+    "use": "Identifies the related work and completes a citation when one is present.",
+    "profileNote": "The profile makes this title mandatory when a related publication citation exists."
+  },
+  "STD40": {
+    "description": "An identifier, such as a DOI, for a related publication.",
+    "use": "Helps users locate and distinguish the related work."
+  },
+  "STD41": {
+    "description": "A formatted citation for a publication related to the study.",
+    "use": "Gives readers a conventional reference to the related work."
+  },
+  "STD42": {
+    "description": "The publication or distribution date of a related work.",
+    "use": "Places the related publication in time."
+  },
+  "STD43": {
+    "description": "A URI pointing to a related publication or its landing page.",
+    "use": "Gives users a route to the related work."
+  },
+  "STD44": {
+    "description": "Additional descriptive notes about the study.",
+    "use": "Preserves context that does not fit the selected study fields."
+  },
+  "FILE01": {
+    "description": "An XML identifier for a described data file.",
+    "use": "Lets other elements refer to the correct file within the document."
+  },
+  "FILE02": {
+    "description": "A URI or URL associated with a data file.",
+    "use": "Provides a location or identifier for accessing the file."
+  },
+  "FILE03": {
+    "description": "The name of a data file, such as survey.csv.",
+    "use": "Helps users recognise the described file."
+  },
+  "FILE04": {
+    "description": "A description of the contents of a data file.",
+    "use": "Explains what the file contains beyond its filename."
+  },
+  "FILE05": {
+    "description": "A classification of how the file is organised, such as rectangular or hierarchical.",
+    "use": "Helps users understand the file's logical structure."
+  },
+  "FILE13": {
+    "description": "The number of cases recorded for a data file.",
+    "use": "Gives users an indication of the file's observation count.",
+    "profileNote": "The profile explicitly selects caseQnty as an optional file dimension and references the DDI 2.6 dimensns definition."
+  },
+  "FILE14": {
+    "description": "The number of variables recorded for a data file.",
+    "use": "Gives users an indication of the file's width or complexity.",
+    "profileNote": "The profile explicitly selects varQnty as an optional file dimension and references the DDI 2.6 dimensns definition."
+  },
+  "FILE06": {
+    "description": "The type or format of a data file, optionally including its character encoding.",
+    "use": "Helps users select software and understand how to read the file."
+  },
+  "FILE07": {
+    "description": "The media type of the file, expressed in the file text's mimeType attribute.",
+    "use": "Provides a machine-readable indication such as text/csv."
+  },
+  "FILE08": {
+    "description": "A fingerprint record identifying the data content or file bytes.",
+    "use": "Supports identification and later verification of data or a file.",
+    "profileNote": "The profile selects dataFingerprint for new fingerprint metadata and distinguishes fingerprints of data content from hashes of file bytes."
+  },
+  "FILE09": {
+    "description": "The value of a digital fingerprint within a fingerprint record.",
+    "use": "Provides the value that can be compared when checking identity.",
+    "profileNote": "The profile makes the fingerprint value mandatory when a data fingerprint exists."
+  },
+  "FILE10": {
+    "description": "The specification of the algorithm used to compute a fingerprint.",
+    "use": "Explains how the fingerprint value was produced."
+  },
+  "FILE11": {
+    "description": "The version of the algorithm used for a fingerprint.",
+    "use": "Helps others reproduce or interpret a fingerprint calculation."
+  },
+  "FILE12": {
+    "description": "Additional notes about the data file.",
+    "use": "Captures file details not covered by the selected technical fields."
+  },
+  "VAR01": {
+    "description": "A logical group of variables, optionally referencing variables or other groups.",
+    "use": "Organises related variables, such as a demographic question set."
+  },
+  "VAR02": {
+    "description": "A human-readable label for a variable group.",
+    "use": "Helps readers understand what the group contains."
+  },
+  "VAR03": {
+    "description": "A variable in the dataset, with attributes such as its name and identifiers.",
+    "use": "Provides the central description of a measured or recorded column."
+  },
+  "VAR04": {
+    "description": "A variable's physical location in a data file, including its file reference.",
+    "use": "Connects a variable description to its location or source file."
+  },
+  "VAR05": {
+    "description": "A concept associated with the variable, optionally using a vocabulary.",
+    "use": "Explains the idea measured by the variable in reusable terms."
+  },
+  "VAR06": {
+    "description": "A short human-readable label for a variable.",
+    "use": "Makes a variable easier to recognise than its abbreviated name alone."
+  },
+  "VAR07": {
+    "description": "A fuller description of the variable's content or meaning.",
+    "use": "Gives context needed to interpret or reuse the variable."
+  },
+  "VAR14": {
+    "description": "A question associated with the variable, optionally with an identifier.",
+    "use": "Connects a recorded variable to the question used to obtain it."
+  },
+  "VAR15": {
+    "description": "The literal wording of a question associated with the variable.",
+    "use": "Lets users see exactly how the question was phrased."
+  },
+  "VAR08": {
+    "description": "A possible category of a variable, optionally marked as missing.",
+    "use": "Organises coded values and identifies categories treated as missing."
+  },
+  "VAR09": {
+    "description": "The recorded value or code for a category.",
+    "use": "Connects a stored value to its interpretation."
+  },
+  "VAR10": {
+    "description": "A human-readable label for a category value.",
+    "use": "Explains what a code such as 1 or 99 means."
+  },
+  "VAR11": {
+    "description": "The representation type of a variable, such as numeric or character.",
+    "use": "Helps users interpret and process the variable's stored values."
+  },
+  "VAR12": {
+    "description": "A summary statistic associated with a variable, identified by type.",
+    "use": "Provides a concise numerical summary of the variable."
+  },
+  "VAR13": {
+    "description": "Additional notes about a variable.",
+    "use": "Captures interpretation or processing context outside the selected fields."
+  },
+  "VAR16": {
+    "description": "A URI in an external link inside a variable note.",
+    "use": "Retains an existing way to point from a variable to an external resource.",
+    "profileNote": "The profile retains this existing control for compatibility and notes that DDI 2.6 deprecates ExtLink."
+  },
+  "MAT01": {
+    "description": "A supplementary material associated with the study, such as a guide or script.",
+    "use": "Connects supporting resources to the metadata record.",
+    "profileNote": "The profile selects otherMat for supplementary resources, such as questionnaires, scripts, codebooks and user guides."
+  },
+  "MAT02": {
+    "description": "A classification of the kind of supplementary material.",
+    "use": "Helps distinguish a questionnaire, guide or other resource by function.",
+    "profileNote": "The profile selects typeOfOtherMaterial to describe a resource’s function, rather than its MIME type."
+  },
+  "MAT03": {
+    "description": "A human-readable label or title for supplementary material.",
+    "use": "Helps users recognise the resource."
+  },
+  "MAT04": {
+    "description": "A description of the supplementary material's content.",
+    "use": "Explains what the supporting resource contains."
+  },
+  "MAT05": {
+    "description": "Additional notes about supplementary material.",
+    "use": "Preserves context that does not fit the selected material fields."
+  }
+}

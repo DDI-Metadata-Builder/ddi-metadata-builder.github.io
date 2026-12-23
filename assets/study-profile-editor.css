@@ -1,0 +1,42 @@
+/* Study Simple uses the same section/fields/add/remove components as Data file. */
+body:not(.comprehensive) #study-profile { display:none; }
+body.comprehensive #study-basic { display:none; }
+#study-profile .full { grid-column:1/-1; }
+#study-profile .study-branch, #study-profile .study-field-group { min-width:0; }
+#study-profile .study-field-group>.add { margin:10px 0 0; }
+#study-profile .study-subgroup { min-width:0; }
+#study-profile .study-subgroup-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px; }
+#study-profile .study-subgroup-head h4 { margin:0; color:var(--ink); font-size:13px; font-weight:750; }
+#study-profile .study-subgroup-fields { padding:0; }
+#study-profile .study-group-fields>.study-branch+.study-branch { padding-top:14px; border-top:1px solid var(--line); }
+#study-profile .study-branch>.add { margin-top:0; }
+#study-profile .study-subgroup .study-branch>.add { margin:10px 0 0; }
+#study-profile .study-entry { gap:5px; }
+#study-profile .study-entry>.fields { padding:10px 0 0; }
+#study-profile .study-repeat-card { margin:0 0 12px; }
+#study-profile .study-repeat-card .section-head { align-items:flex-start; border-left:0; background:#fbfcfe; }
+#study-profile .study-repeat-card .section-head h3 { font-size:13px; margin:0; }
+#study-profile .study-repeat-card>.fields { padding:16px; }
+#study-profile .study-details { grid-column:1/-1; min-width:0; margin:4px 0; }
+#study-profile .study-details>summary { cursor:pointer; color:var(--muted); font-size:12px; font-weight:600; padding:6px 0; }
+#study-profile .study-details[data-open-key$="-optional"][open] { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+#study-profile .study-details[data-open-key$="-optional"]>summary { grid-column:1/-1; }
+#study-profile .study-details>.study-branch { margin-top:10px; }
+#study-profile .study-entry>.study-details>.fields { padding:10px 0; }
+#study-profile .study-entry .path { overflow-wrap:anywhere; }
+#study-profile .study-entry .note { margin:6px 0; }
+#study-profile .tree-actions { margin:0; flex-wrap:wrap; justify-content:flex-end; align-items:center; }
+#study-profile button:disabled { opacity:.45; cursor:not-allowed; }
+#study-profile input[readonly], #study-profile textarea[readonly] { background:#f4f6fa; }
+@media(max-width:640px) {
+  #study-profile .study-details[data-open-key$="-optional"][open] { grid-template-columns:1fr; }
+}
+
+#study-profile .study-entry>.study-primary-fields { padding:0; }
+
+/* The former Comprehensive form now appears in Simple, including every field. */
+#study-basic .advanced { display:block; }
+#study-basic .field.advanced { display:flex; }
+
+#study-profile .study-container-language{display:inline-flex;align-items:center;gap:12px;margin-left:auto}
+#study-profile .title-label-row{min-width:0}

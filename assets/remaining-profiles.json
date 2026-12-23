@@ -1,0 +1,1056 @@
+{
+  "file": {
+    "version": "2.6",
+    "key": "file",
+    "basePath": "/codeBook/fileDscr",
+    "description": "Describe the data files and their technical characteristics.",
+    "headings": {},
+    "fields": [
+      {
+        "id": "FILE01",
+        "label": "File identifier",
+        "path": "/codeBook/fileDscr",
+        "attribute": "ID",
+        "attributes": [],
+        "requirement": "Recommended",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE02",
+        "label": "File URL",
+        "path": "/codeBook/fileDscr",
+        "attribute": "URI",
+        "attributes": [],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE03",
+        "label": "File name",
+        "path": "/codeBook/fileDscr/fileTxt/fileName",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Recommended",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE04",
+        "label": "File contents",
+        "path": "/codeBook/fileDscr/fileTxt/fileCont",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE05",
+        "label": "File structure",
+        "path": "/codeBook/fileDscr/fileTxt/fileStrc",
+        "attribute": null,
+        "attributes": [
+          "type",
+          "otherType"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE13",
+        "label": "Number of cases",
+        "path": "/codeBook/fileDscr/fileTxt/dimensns/caseQnty",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE14",
+        "label": "Number of variables",
+        "path": "/codeBook/fileDscr/fileTxt/dimensns/varQnty",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE06",
+        "label": "File type",
+        "path": "/codeBook/fileDscr/fileTxt/fileType",
+        "attribute": null,
+        "attributes": [
+          "charset",
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE07",
+        "label": "MIME type",
+        "path": "/codeBook/fileDscr/fileTxt",
+        "attribute": "mimeType",
+        "attributes": [],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE08",
+        "label": "Data fingerprint",
+        "path": "/codeBook/fileDscr/fileTxt/dataFingerprint",
+        "attribute": null,
+        "attributes": [
+          "type"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE09",
+        "label": "Digital fingerprint value",
+        "path": "/codeBook/fileDscr/fileTxt/dataFingerprint/digitalFingerprintValue",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Mandatory if data fingerprint exists",
+        "cardinality": {
+          "min": 1,
+          "max": 1
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE10",
+        "label": "Algorithm specification",
+        "path": "/codeBook/fileDscr/fileTxt/dataFingerprint/algorithmSpecification",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE11",
+        "label": "Algorithm version",
+        "path": "/codeBook/fileDscr/fileTxt/dataFingerprint/algorithmVersion",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILE12",
+        "label": "File notes",
+        "path": "/codeBook/fileDscr/notes",
+        "attribute": null,
+        "attributes": [
+          "level",
+          "type",
+          "subject",
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILEB01",
+        "label": "fileDscr",
+        "path": "/codeBook/fileDscr",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Structural",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILEB02",
+        "label": "fileTxt",
+        "path": "/codeBook/fileDscr/fileTxt",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Structural",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "FILEB03",
+        "label": "dimensns",
+        "path": "/codeBook/fileDscr/fileTxt/dimensns",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Structural",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "File",
+        "description": "",
+        "rows": [
+          {
+            "id": "FILEB01",
+            "label": "File",
+            "component": "Nested block",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "File Identification",
+        "description": "Provide the file identifier and access URL.",
+        "rows": [
+          {
+            "id": "FILE01",
+            "label": "File identifier",
+            "component": "Text input",
+            "repeat": false
+          },
+          {
+            "id": "FILE02",
+            "label": "File URL",
+            "component": "URL input",
+            "repeat": false
+          }
+        ]
+      },
+      {
+        "label": "File information",
+        "description": "Provide the file name and describe its contents.",
+        "rows": [
+          {
+            "id": "FILEB02",
+            "label": "File text",
+            "component": "Nested block",
+            "repeat": true
+          },
+          {
+            "id": "FILE03",
+            "label": "File name",
+            "component": "Text input",
+            "repeat": true
+          },
+          {
+            "id": "FILE04",
+            "label": "File contents",
+            "component": "Textarea group",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "File structure",
+        "description": "Specify how the data are organised within the file.",
+        "rows": [
+          {
+            "id": "FILE05",
+            "label": "File structure",
+            "component": "Attribute group",
+            "repeat": false
+          }
+        ]
+      },
+      {
+        "label": "File dimensions",
+        "description": "Specify the number of cases and variables in the file.",
+        "rows": [
+          {
+            "id": "FILEB03",
+            "label": "File dimensions",
+            "component": "Nested block",
+            "repeat": false
+          },
+          {
+            "id": "FILE13",
+            "label": "Number of cases",
+            "component": "Number input",
+            "repeat": true
+          },
+          {
+            "id": "FILE14",
+            "label": "Number of variables",
+            "component": "Number input",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "File format",
+        "description": "Specify the file format, character encoding and media type.",
+        "rows": [
+          {
+            "id": "FILE06",
+            "label": "File type",
+            "component": "Field group",
+            "repeat": true
+          },
+          {
+            "id": "FILE07",
+            "label": "MIME type",
+            "component": "Text input",
+            "repeat": false
+          }
+        ]
+      },
+      {
+        "label": "Data fingerprint",
+        "description": "Provide a digital fingerprint to identify or verify the data or file.",
+        "rows": [
+          {
+            "id": "FILE08",
+            "label": "Data fingerprint",
+            "component": "Nested block",
+            "repeat": true
+          },
+          {
+            "id": "FILE09",
+            "label": "Fingerprint value",
+            "component": "Text input",
+            "repeat": false
+          },
+          {
+            "id": "FILE10",
+            "label": "Algorithm specification",
+            "component": "Text input",
+            "repeat": false
+          },
+          {
+            "id": "FILE11",
+            "label": "Algorithm version",
+            "component": "Text input",
+            "repeat": false
+          }
+        ]
+      },
+      {
+        "label": "File notes",
+        "description": "Provide additional information about the data file.",
+        "rows": [
+          {
+            "id": "FILE12",
+            "label": "Notes",
+            "component": "Textarea group",
+            "repeat": true
+          }
+        ]
+      }
+    ]
+  },
+  "data": {
+    "version": "2.6",
+    "key": "data",
+    "basePath": "/codeBook/dataDscr",
+    "description": "Describe the variables and how they are organised.",
+    "headings": {},
+    "fields": [
+      {
+        "id": "VAR01",
+        "label": "Variable group",
+        "path": "/codeBook/dataDscr/varGrp",
+        "attribute": null,
+        "attributes": [
+          "ID",
+          "name",
+          "type",
+          "otherType",
+          "var",
+          "varGrp"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR02",
+        "label": "Group label",
+        "path": "/codeBook/dataDscr/varGrp/labl",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR03",
+        "label": "Variable",
+        "path": "/codeBook/dataDscr/var",
+        "attribute": null,
+        "attributes": [
+          "ID",
+          "name",
+          "files",
+          "intrvl",
+          "qstn"
+        ],
+        "requirement": "Recommended",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR04",
+        "label": "Variable location",
+        "path": "/codeBook/dataDscr/var/location",
+        "attribute": null,
+        "attributes": [
+          "fileid"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR05",
+        "label": "Variable concept",
+        "path": "/codeBook/dataDscr/var/concept",
+        "attribute": null,
+        "attributes": [
+          "vocab",
+          "vocabURI"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR06",
+        "label": "Variable label",
+        "path": "/codeBook/dataDscr/var/labl",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Recommended",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR07",
+        "label": "Variable description",
+        "path": "/codeBook/dataDscr/var/txt",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Recommended",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR14",
+        "label": "Question",
+        "path": "/codeBook/dataDscr/var/qstn",
+        "attribute": null,
+        "attributes": [
+          "ID"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR15",
+        "label": "Question text",
+        "path": "/codeBook/dataDscr/var/qstn/qstnLit",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR08",
+        "label": "Category",
+        "path": "/codeBook/dataDscr/var/catgry",
+        "attribute": null,
+        "attributes": [
+          "missing"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR09",
+        "label": "Category value",
+        "path": "/codeBook/dataDscr/var/catgry/catValu",
+        "attribute": null,
+        "attributes": [],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR10",
+        "label": "Category label",
+        "path": "/codeBook/dataDscr/var/catgry/labl",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR11",
+        "label": "Variable format",
+        "path": "/codeBook/dataDscr/var/varFormat",
+        "attribute": null,
+        "attributes": [
+          "type"
+        ],
+        "requirement": "Recommended",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR12",
+        "label": "Summary statistics",
+        "path": "/codeBook/dataDscr/var/sumStat",
+        "attribute": null,
+        "attributes": [
+          "type",
+          "otherType"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR13",
+        "label": "Variable notes",
+        "path": "/codeBook/dataDscr/var/notes",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "VAR16",
+        "label": "Variable external-link URI",
+        "path": "/codeBook/dataDscr/var/notes/ExtLink",
+        "attribute": "URI",
+        "attributes": [],
+        "requirement": "Recommended",
+        "cardinality": {
+          "min": 0,
+          "max": 1
+        },
+        "modes": [
+          "simple",
+          "comprehensive"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Variable groups",
+        "description": "Organise related variables into groups.",
+        "rows": [
+          {
+            "id": "VAR01",
+            "label": "Variable group",
+            "component": "Nested block",
+            "repeat": true
+          },
+          {
+            "id": "VAR02",
+            "label": "Group label",
+            "component": "Field group",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Variable",
+        "description": "Describe an individual variable.",
+        "rows": [
+          {
+            "id": "VAR03",
+            "label": "Variable",
+            "component": "Nested block",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Variable information",
+        "description": "Provide labels, descriptions and concepts for the variable.",
+        "rows": [
+          {
+            "id": "VAR03",
+            "label": "Variable attributes",
+            "component": "Attribute group",
+            "repeat": false
+          },
+          {
+            "id": "VAR06",
+            "label": "Variable label",
+            "component": "Field group",
+            "repeat": true
+          },
+          {
+            "id": "VAR07",
+            "label": "Description",
+            "component": "Textarea group",
+            "repeat": true
+          },
+          {
+            "id": "VAR05",
+            "label": "Concept",
+            "component": "Concept",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Variable location",
+        "description": "Identify the file associated with the variable location.",
+        "rows": [
+          {
+            "id": "VAR04",
+            "label": "Location",
+            "component": "Attribute group",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Question",
+        "description": "Record the question associated with the variable.",
+        "rows": [
+          {
+            "id": "VAR14",
+            "label": "Question (including Question ID)",
+            "component": "Nested block",
+            "repeat": true
+          },
+          {
+            "id": "VAR15",
+            "label": "Question text",
+            "component": "Textarea group",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Categories",
+        "description": "Define variable values, their labels and missing-value status.",
+        "rows": [
+          {
+            "id": "VAR08",
+            "label": "Category (including Missing)",
+            "component": "Nested block",
+            "repeat": true
+          },
+          {
+            "id": "VAR09",
+            "label": "Category value",
+            "component": "Text input",
+            "repeat": false
+          },
+          {
+            "id": "VAR10",
+            "label": "Category label",
+            "component": "Field group",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Variable format",
+        "description": "Specify the representation format of the variable.",
+        "rows": [
+          {
+            "id": "VAR11",
+            "label": "Variable format",
+            "component": "Attribute group",
+            "repeat": false
+          }
+        ]
+      },
+      {
+        "label": "Summary statistics",
+        "description": "Provide descriptive statistics for the variable.",
+        "rows": [
+          {
+            "id": "VAR12",
+            "label": "Summary statistics",
+            "component": "Field group",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Variable notes",
+        "description": "Provide additional information about the variable.",
+        "rows": [
+          {
+            "id": "VAR13",
+            "label": "Notes",
+            "component": "Textarea group",
+            "repeat": true
+          },
+          {
+            "id": "VAR16",
+            "label": "Variable external-link URI",
+            "component": "URL input",
+            "repeat": false
+          }
+        ]
+      }
+    ]
+  },
+  "material": {
+    "version": "2.6",
+    "key": "material",
+    "basePath": "/codeBook",
+    "description": "Describe supplementary materials associated with the study.",
+    "headings": {},
+    "fields": [
+      {
+        "id": "MAT01",
+        "label": "Other material",
+        "path": "/codeBook/otherMat",
+        "attribute": null,
+        "attributes": [
+          "ID",
+          "URI",
+          "level",
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "MAT02",
+        "label": "Material type",
+        "path": "/codeBook/otherMat/typeOfOtherMaterial",
+        "attribute": null,
+        "attributes": [
+          "xml:lang",
+          "vocab",
+          "vocabURI",
+          "vocabInstanceURI",
+          "vocabInstanceCodeTerm"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "MAT03",
+        "label": "Material label",
+        "path": "/codeBook/otherMat/labl",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "MAT04",
+        "label": "Material description",
+        "path": "/codeBook/otherMat/txt",
+        "attribute": null,
+        "attributes": [
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      },
+      {
+        "id": "MAT05",
+        "label": "Material notes",
+        "path": "/codeBook/otherMat/notes",
+        "attribute": null,
+        "attributes": [
+          "level",
+          "type",
+          "subject",
+          "xml:lang"
+        ],
+        "requirement": "Optional",
+        "cardinality": {
+          "min": 0,
+          "max": "unbounded"
+        },
+        "modes": [
+          "comprehensive"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Other related material",
+        "description": "Describe a supplementary material associated with the study.",
+        "rows": [
+          {
+            "id": "MAT01",
+            "label": "Material",
+            "component": "Nested block",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Material identification",
+        "description": "Provide the material identifier, access link and applicable level.",
+        "rows": [
+          {
+            "id": "MAT01",
+            "label": "Material attributes",
+            "component": "Attribute group",
+            "repeat": false
+          }
+        ]
+      },
+      {
+        "label": "Material information",
+        "description": "Describe the name, type and content of the material.",
+        "rows": [
+          {
+            "id": "MAT03",
+            "label": "Material label",
+            "component": "Field group",
+            "repeat": true
+          },
+          {
+            "id": "MAT02",
+            "label": "Material type",
+            "component": "Concept",
+            "repeat": true
+          },
+          {
+            "id": "MAT04",
+            "label": "Material description",
+            "component": "Textarea group",
+            "repeat": true
+          }
+        ]
+      },
+      {
+        "label": "Material notes",
+        "description": "Provide additional information about the material.",
+        "rows": [
+          {
+            "id": "MAT05",
+            "label": "Notes",
+            "component": "Textarea group",
+            "repeat": true
+          }
+        ]
+      }
+    ]
+  }
+}

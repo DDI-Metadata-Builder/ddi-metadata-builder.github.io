@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <title>DDI XML preservation tests</title>
-<script src="../assets/ddi-xml-document.js"></script>
+<script src="../assets/ddi-xml-document.js?v=ffc5f4b2a5"></script>
 <pre id="results"></pre>
 <script>
   const fixture = `<?xml version="1.0" encoding="UTF-8"?>
@@ -23,6 +23,21 @@
   };
   const assert = (condition, message) => { if (!condition) throw new Error(message); };
   const includes = (xml, value) => assert(xml.includes(value), 'missing ' + value);
+
+  test('document dates prefer @date and preserve descriptions until edited', () => {
+    for (const [key, group, tag] of [['docDate', 'prodStmt', 'prodDate'], ['docDistDate', 'distStmt', 'distDate']]) {
+      const state = DdiXmlDocument.parse(`<codeBook xmlns="ddi:codebook:2_6" version="2.6"><docDscr><citation><${group}><${tag} date="2026-12-09">December 9, 2026\n </${tag}></${group}></citation></docDscr></codeBook>`);
+      assert(DdiXmlDocument.readField(state, key) === '2026-12-09', 'date attribute not read');
+      includes(DdiXmlDocument.serialize(state), 'December 9, 2026');
+      DdiXmlDocument.updateField(state, key, '2026-12-10');
+      includes(DdiXmlDocument.serialize(state), `<${tag} date="2026-12-10">2026-12-10</${tag}>`);
+      DdiXmlDocument.updateField(state, key, '');
+      assert(DdiXmlDocument.readField(state, key) === '', 'date not cleared');
+      assert(!DdiXmlDocument.serialize(state).includes('date='), 'stale date attribute');
+      const legacy = DdiXmlDocument.parse(`<codeBook><docDscr><citation><${group}><${tag}>2026-12-09</${tag}></${group}></citation></docDscr></codeBook>`);
+      assert(DdiXmlDocument.readField(legacy, key) === '2026-12-09', 'legacy ISO text not read');
+    }
+  });
 
   test('unaltered complex XML round-trips without losing preserved content', () => {
     const state = DdiXmlDocument.parse(fixture);

@@ -11,11 +11,22 @@
   const DDI_26_NAMESPACE = 'ddi:codebook:2_6';
 
   const fieldBindings = Object.freeze({
+    docIdAgency: { path: ['docDscr', 'citation', 'titlStmt', 'IDNo'], attribute: 'agency' },
+    docContact: { path: ['docDscr', 'citation', 'distStmt', 'contact'] },
+    docPlace: { path: ['docDscr', 'citation', 'prodStmt', 'prodPlac'] },
+    docId: { path: ['docDscr', 'citation', 'titlStmt', 'IDNo'] },
+    docDistDate: { path: ['docDscr', 'citation', 'distStmt', 'distDate'], dateValue: true },
+    docVerResp: { path: ['docDscr', 'citation', 'verStmt', 'verResp'] },
+    docBiblCit: { path: ['docDscr', 'citation', 'biblCit'] },
+    docSoftware: { path: ['docDscr', 'citation', 'prodStmt', 'software'] },
+    docNotes: { path: ['docDscr', 'notes'] },
+
+    docTitleLang: { path: ['docDscr', 'citation', 'titlStmt', 'titl'], attribute: 'xml:lang', namespace: 'http://www.w3.org/XML/1998/namespace' },
     docTitle: { path: ['docDscr', 'citation', 'titlStmt', 'titl'] },
     docSubtitle: { path: ['docDscr', 'citation', 'titlStmt', 'subTitl'] },
     docAltTitle: { path: ['docDscr', 'citation', 'titlStmt', 'altTitl'] },
     docProducer: { path: ['docDscr', 'citation', 'prodStmt', 'producer'] },
-    docDate: { path: ['docDscr', 'citation', 'prodStmt', 'prodDate'] },
+    docDate: { path: ['docDscr', 'citation', 'prodStmt', 'prodDate'], dateValue: true },
     docLanguage: { path: ['docDscr', 'citation', 'prodStmt', 'language'], attribute: 'languageCode' },
     docVersion: { path: ['docDscr', 'citation', 'verStmt', 'version'] },
     author: { path: ['docDscr', 'citation', 'rspStmt', 'AuthEnty'] },
@@ -177,13 +188,25 @@
     let node = findPath(start, binding.path);
     if (!node && !valueText) return false;
     if (!node) node = ensurePath(state, start, binding.path);
-    if (binding.attribute) {
-      if (valueText) node.setAttribute(binding.attribute, valueText);
+    if (binding.dateValue) {
+      if (valueText) node.setAttribute('date', valueText);
+      else node.removeAttribute('date');
+      node.textContent = valueText;
+    } else if (binding.attribute) {
+      if (binding.namespace) {
+        if (valueText) node.setAttributeNS(binding.namespace, binding.attribute, valueText);
+        else node.removeAttributeNS(binding.namespace, binding.attribute.split(':').pop());
+      } else if (valueText) node.setAttribute(binding.attribute, valueText);
       else node.removeAttribute(binding.attribute);
     } else if (node.textContent !== valueText) {
       // Editing a displayed text field intentionally replaces that field's
       // content; untouched mixed content elsewhere stays in the DOM.
-      node.textContent = valueText;
+      if (binding.path[0] === 'stdyDscr' && node.children.length) {
+        // Study controls edit only the direct description, retaining concepts,
+        // citations and imported mixed-content children in their original order.
+        [...node.childNodes].filter(child => child.nodeType === 3 || child.nodeType === 4).forEach(child => child.remove());
+        if (valueText) node.insertBefore(node.ownerDocument.createTextNode(valueText), node.firstChild);
+      } else node.textContent = valueText;
     }
     return true;
   }
@@ -192,13 +215,20 @@
     const documentXml = new DOMParser().parseFromString(content, 'application/xml');
     if (documentXml.getElementsByTagName('parsererror').length) throw new Error('XML parsing failed.');
     const root = documentXml.documentElement;
-    if (!root || root.localName !== 'codeBook') throw new Error('Expected a DDI <codeBook> document.');
+    if (!root || root.localName !== 'codeBook') { const books=[...documentXml.getElementsByTagNameNS('*','codeBook')]; if(books.length) throw new Error('This OAI-PMH response contains '+books.length+' codeBook records; import a single codeBook XML file.'); throw new Error('Expected a DDI <codeBook> document.'); }
+    const namespace = root.namespaceURI || '';
+    const version = root.getAttribute('version') || '';
+    const namespaceVersion = /^ddi:codebook:2_([0-5])$/.exec(namespace);
+    const legacyVersion = namespaceVersion ? '2.' + namespaceVersion[1] : (!namespace && /^2\.[0-5]$/.test(version) ? version : '');
     const declaration = (String(content).match(/^\uFEFF?\s*(<\?xml\s[\s\S]*?\?>)/i) || [])[1] || '';
     return {
       document: documentXml,
       declaration,
-      namespace: root.namespaceURI || '',
-      isDdi26: root.namespaceURI === DDI_26_NAMESPACE && root.getAttribute('version') === '2.6'
+      namespace,
+      legacyVersion,
+      isLegacyDdi: Boolean(legacyVersion),
+      isDdi26: root.namespaceURI === DDI_26_NAMESPACE && root.getAttribute('version') === '2.6',
+      isDdi25: root.namespaceURI === 'ddi:codebook:2_5' && root.getAttribute('version') === '2.5'
     };
   }
 
@@ -213,6 +243,10 @@
     const root = rootFor(state);
     const node = binding && findPath(root, binding.path);
     if (!node) return '';
+    if (binding.dateValue) return node.getAttribute('date') || node.textContent.trim();
+    if (!binding.attribute && binding.path[0] === 'stdyDscr' && node.children.length) {
+      return [...node.childNodes].filter(child => child.nodeType === 3 || child.nodeType === 4).map(child => child.nodeValue).join('').trim();
+    }
     return binding.attribute ? node.getAttribute(binding.attribute) || '' : node.textContent.trim();
   }
 

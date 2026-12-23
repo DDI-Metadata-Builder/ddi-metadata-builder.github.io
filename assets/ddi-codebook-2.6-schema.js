@@ -261,7 +261,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -279,7 +299,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}ConOps": {
@@ -376,7 +447,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -394,7 +485,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}CubeCoord": {
@@ -558,7 +700,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -576,7 +738,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}ExtLink": {
@@ -760,7 +973,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -778,7 +1011,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}Link": {
@@ -987,7 +1271,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -1005,7 +1309,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}TotlResp": {
@@ -1097,7 +1452,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -1115,7 +1490,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}abstract": {
@@ -1222,7 +1648,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -1240,7 +1686,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}accsPlac": {
@@ -1371,7 +1868,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -1389,7 +1906,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}actMin": {
@@ -1481,7 +2049,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -1512,6 +2100,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -1642,7 +2280,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -1660,7 +2318,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}anlyInfo": {
@@ -1878,7 +2587,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -1909,6 +2638,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -2039,7 +2818,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -2070,6 +2869,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -2218,7 +3067,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -2236,7 +3105,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}authorizingAgency": {
@@ -2469,7 +3389,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -2500,6 +3440,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -2635,7 +3625,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -2653,7 +3663,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}biblCit": {
@@ -2750,7 +3811,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -2768,7 +3849,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}boundPoly": {
@@ -2943,7 +4075,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -2961,7 +4113,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}catLevel": {
@@ -3177,7 +4380,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -3195,7 +4418,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}catValu": {
@@ -3287,7 +4561,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -3305,7 +4599,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}catgry": {
@@ -3782,7 +5127,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -3800,7 +5165,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}citation": {
@@ -4143,7 +5559,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -4161,7 +5597,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}codInstr": {
@@ -4253,7 +5740,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -4271,7 +5778,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}codeBook": {
@@ -5425,7 +6983,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -5443,7 +7021,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}collMode": {
@@ -5535,7 +7164,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -5566,6 +7215,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -5696,7 +7395,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -5714,7 +7433,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}collSize": {
@@ -5806,7 +7576,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -5824,7 +7614,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}collectorTraining": {
@@ -5921,7 +7762,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -5952,6 +7813,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -6343,7 +8254,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -6361,7 +8292,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}concept": {
@@ -6498,7 +8480,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -6516,7 +8518,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}conditions": {
@@ -6608,7 +8661,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -6626,7 +8699,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}confDec": {
@@ -6738,7 +8862,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -6756,7 +8900,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}contact": {
@@ -6887,7 +9082,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -6905,7 +9120,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}controlledVocabUsed": {
@@ -7194,7 +9460,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -7212,7 +9498,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}custodian": {
@@ -7614,7 +9951,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -7645,6 +10002,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -7775,7 +10182,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -7806,6 +10233,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -8362,7 +10839,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -8380,7 +10877,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}dataDscr": {
@@ -8843,7 +11391,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -8874,6 +11442,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -9004,7 +11622,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -9022,7 +11660,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}dataProcessing": {
@@ -9119,7 +11808,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -9150,6 +11859,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -9280,7 +12039,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -9298,7 +12077,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}defntn": {
@@ -9390,7 +12220,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -9408,7 +12258,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}depDate": {
@@ -9505,7 +12406,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -9523,7 +12444,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}deposReq": {
@@ -9615,7 +12587,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -9633,7 +12625,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}depositr": {
@@ -9759,7 +12802,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -9777,7 +12840,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}derivation": {
@@ -10159,7 +13273,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -10177,7 +13311,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}dimensns": {
@@ -10428,7 +13613,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -10446,7 +13651,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}distDate": {
@@ -10543,7 +13799,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -10561,7 +13837,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}distStmt": {
@@ -10851,7 +14178,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -10869,7 +14216,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}div": {
@@ -11641,7 +15039,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -11659,7 +15077,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}drvcmd": {
@@ -11756,7 +15225,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -11774,7 +15263,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}drvdesc": {
@@ -11866,7 +15406,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -11884,7 +15444,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}eastBL": {
@@ -11976,13 +15587,84 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}embargo": {
@@ -12094,7 +15776,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -12112,7 +15814,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}emph": {
@@ -12531,7 +16284,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -12562,6 +16335,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -13364,7 +17187,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -13382,7 +17225,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}fileDerivation": {
@@ -13754,7 +17648,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -13772,7 +17686,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}filePlac": {
@@ -13864,7 +17829,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -13882,7 +17867,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}fileQnty": {
@@ -13974,7 +18010,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -13992,7 +18048,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}fileStrc": {
@@ -14549,7 +18656,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -14567,7 +18694,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}format": {
@@ -14704,7 +18882,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -14722,7 +18920,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}forward": {
@@ -14819,7 +19068,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -14837,7 +19106,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}frameUnit": {
@@ -15042,7 +19362,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -15073,6 +19413,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -15242,7 +19632,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -15260,7 +19670,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}generalDataFormat": {
@@ -15397,7 +19858,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -15415,7 +19896,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}geoBndBox": {
@@ -15719,7 +20251,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -15750,6 +20302,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -15880,7 +20482,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -15911,6 +20533,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -16071,7 +20743,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -16089,7 +20781,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}gringLat": {
@@ -16181,13 +20924,84 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}gringLon": {
@@ -16279,13 +21093,84 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}guide": {
@@ -16377,7 +21262,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -16395,7 +21300,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}head": {
@@ -16502,7 +21458,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "element",
@@ -16527,6 +21503,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}emph",
           "minOccurs": 0,
@@ -16854,7 +21880,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -16872,7 +21918,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}imputation": {
@@ -17009,7 +22106,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -17027,7 +22144,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}instrumentDevelopment": {
@@ -17124,7 +22292,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -17155,6 +22343,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -17536,7 +22774,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "element",
@@ -17573,6 +22831,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}emph",
           "minOccurs": 0,
@@ -17760,7 +23068,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -17778,7 +23106,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}key": {
@@ -17870,7 +23249,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -17895,6 +23294,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}table",
           "minOccurs": 0,
@@ -18051,7 +23500,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -18069,7 +23538,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}label": {
@@ -18176,7 +23696,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "element",
@@ -18195,6 +23735,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}emph",
           "minOccurs": 0,
@@ -18345,7 +23935,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -18363,7 +23973,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}language": {
@@ -18465,7 +24126,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -18483,7 +24164,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}license": {
@@ -18598,7 +24330,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -18616,7 +24368,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}list": {
@@ -19043,7 +24846,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -19061,7 +24884,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}measure": {
@@ -19584,13 +25458,84 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}mrow": {
@@ -20420,7 +26365,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -20451,6 +26416,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -20581,13 +26596,84 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}notes": {
@@ -20714,7 +26800,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -20739,6 +26845,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}table",
           "minOccurs": 0,
@@ -20889,7 +27045,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -20907,7 +27083,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}othId": {
@@ -21043,7 +27270,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -21061,7 +27308,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}othRefs": {
@@ -21153,7 +27451,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -21178,6 +27496,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}citation",
           "minOccurs": 0,
@@ -21690,7 +28058,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -21708,7 +28096,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}p": {
@@ -21815,7 +28254,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "element",
@@ -21840,6 +28299,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}emph",
           "minOccurs": 0,
@@ -21989,7 +28498,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -22007,7 +28536,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}participant": {
@@ -22512,7 +29092,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -22530,7 +29130,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}preQTxt": {
@@ -22622,7 +29273,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -22640,7 +29311,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}prodDate": {
@@ -22737,7 +29459,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -22755,7 +29497,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}prodPlac": {
@@ -22847,7 +29640,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -22865,7 +29678,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}prodStmt": {
@@ -23231,7 +30095,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -23249,7 +30133,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}purpose": {
@@ -23361,7 +30296,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -23379,7 +30334,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}qstn": {
@@ -23524,7 +30530,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -23579,6 +30605,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}preQTxt",
           "minOccurs": 0,
@@ -23790,7 +30866,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -23808,7 +30904,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}qualityStatement": {
@@ -24358,7 +31505,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -24376,7 +31543,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}recPrCas": {
@@ -24468,7 +31686,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -24486,7 +31724,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}referencePeriod": {
@@ -24715,7 +32004,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -24740,6 +32049,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}citation",
           "minOccurs": 0,
@@ -24851,7 +32210,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -24876,6 +32255,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}citation",
           "minOccurs": 0,
@@ -24987,7 +32416,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -25012,6 +32461,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}citation",
           "minOccurs": 0,
@@ -25128,7 +32627,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -25159,6 +32678,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -25448,7 +33017,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -25466,7 +33055,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}respUnit": {
@@ -25558,7 +33198,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -25589,6 +33249,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -25719,7 +33429,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -25737,7 +33467,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}row": {
@@ -26029,7 +33810,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -26060,6 +33861,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -26770,7 +34621,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -26788,7 +34659,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}selector": {
@@ -26898,7 +34820,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -26916,7 +34858,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}serName": {
@@ -27013,7 +35006,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -27031,7 +35044,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}serStmt": {
@@ -27521,7 +35585,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -27539,7 +35623,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}sourceCitation": {
@@ -28123,13 +36258,84 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}specPerm": {
@@ -28241,7 +36447,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -28259,7 +36485,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}specificElements": {
@@ -28373,7 +36650,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -28391,7 +36688,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}srcDocu": {
@@ -28483,7 +36831,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -28501,7 +36869,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}srcOrig": {
@@ -28593,7 +37012,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -28624,6 +37063,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -29095,7 +37584,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -29113,7 +37622,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}stdyClas": {
@@ -29210,7 +37770,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -29241,6 +37821,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -29915,7 +38545,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -29933,7 +38583,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}studyDevelopment": {
@@ -30108,7 +38809,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -30126,7 +38847,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}subject": {
@@ -30639,7 +39411,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -30657,7 +39449,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}table": {
@@ -31320,7 +40163,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -31351,6 +40214,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -31502,7 +40415,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -31520,7 +40453,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}titl": {
@@ -31612,7 +40596,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -31630,7 +40634,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}titlStmt": {
@@ -31926,7 +40981,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -31944,7 +41019,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}txt": {
@@ -32046,7 +41172,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -32071,6 +41217,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}table",
           "minOccurs": 0,
@@ -32227,7 +41423,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -32245,7 +41461,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}typeOfCodingInstruction": {
@@ -32382,7 +41649,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -32400,7 +41687,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}typeOfDataSrc": {
@@ -32537,7 +41875,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -32555,7 +41913,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}typeOfDevelopmentActivity": {
@@ -32692,7 +42101,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -32710,7 +42139,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}typeOfExPostEvaluation": {
@@ -32847,7 +42327,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -32865,7 +42365,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}typeOfOtherMaterial": {
@@ -33002,7 +42553,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -33020,7 +42591,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}typeOfSetAvailability": {
@@ -33157,7 +42779,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -33175,7 +42817,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}undocCod": {
@@ -33267,7 +42960,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -33285,7 +42998,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}unitType": {
@@ -33382,7 +43146,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -33413,6 +43197,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -33558,7 +43392,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -33589,6 +43443,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -33719,7 +43623,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -33750,6 +43674,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -35286,7 +45260,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -35304,7 +45298,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}varGrp": {
@@ -35641,7 +45686,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -35659,7 +45724,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}varRange": {
@@ -35847,7 +45963,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -35865,7 +46001,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}verStmt": {
@@ -36088,7 +46275,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -36106,7 +46313,58 @@ window.DdiCodebookSchemaMetadata = {
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{ddi:codebook:2_6}weight": {
@@ -36198,7 +46456,27 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "kind": "group",
@@ -36229,6 +46507,56 @@ window.DdiCodebookSchemaMetadata = {
         ]
       },
       "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
         {
           "element": "{ddi:codebook:2_6}concept",
           "minOccurs": 0,
@@ -36359,13 +46687,84 @@ window.DdiCodebookSchemaMetadata = {
                 "kind": "group",
                 "minOccurs": 1,
                 "maxOccurs": 1,
-                "children": []
+                "children": [
+                  {
+                    "kind": "choice",
+                    "minOccurs": 1,
+                    "maxOccurs": 1,
+                    "children": [
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}ExtLink",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      },
+                      {
+                        "kind": "element",
+                        "element": "{ddi:codebook:2_6}Link",
+                        "minOccurs": 0,
+                        "maxOccurs": "unbounded"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "children": [],
+      "children": [
+        {
+          "element": "{ddi:codebook:2_6}ExtLink",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "element": "{ddi:codebook:2_6}Link",
+          "minOccurs": 0,
+          "maxOccurs": "unbounded",
+          "groups": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "choice",
+              "minOccurs": 0,
+              "maxOccurs": "unbounded"
+            },
+            {
+              "id": "0.0.0.0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
       "simpleType": null
     },
     "{http://purl.org/dc/elements/1.1/}any": {

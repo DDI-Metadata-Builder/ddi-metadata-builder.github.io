@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the DDI Codebook Studio metadata profile, including elements, DDI paths, attributes, requirements, cardinalities and editor modes.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://ddi-metadata-builder.github.io/documentation.html">
+  <title>Documentation · DDI Codebook Studio</title>
+  <link rel="icon" href="assets/favicon-48.png?v=1" type="image/png" sizes="48x48">
+  <link rel="stylesheet" href="assets/site-shell.css?v=a1cfaa600f">
+  <link rel="stylesheet" href="assets/documentation.css?v=f7ea8004ba">
+</head>
+<body data-page="documentation">
+  <div data-site-header></div>
+  <main class="documentation">
+    <div class="page-intro">
+      <p class="eyebrow">DDI Codebook Studio</p>
+      <h1>Metadata profile</h1>
+      <p class="lead">A reference to the metadata elements selected for the editor, their DDI paths and their use in each mode.</p>
+    </div>
+    <section class="overview" aria-labelledby="scope-title">
+      <div>
+        <h2 id="scope-title">About this profile</h2>
+        <p>These fields were selected using real-world examples and relevant research. Comprehensive is a selection for common documentation needs; it does not cover every DDI Codebook element. The editor targets DDI Codebook 2.6 and preserves imported XML outside the selected fields.</p>
+        <p>The profile is a working draft. Requirements are application choices or contextual schema requirements, not official DDI recommendations. See the <a href="profiles/ddi-profile.md">full metadata profile</a> for detailed constraints, implementation notes and references.</p>
+      </div>
+      <div class="requirements">
+        <h3>Reading the requirements</h3>
+        <dl>
+          <div><dt>Mandatory</dt><dd>Required for every record: Document title and Study title.</dd></div>
+          <div><dt>Mandatory if …</dt><dd>Required only when the stated parent exists.</dd></div>
+          <div><dt>Recommended</dt><dd>Recommended by this application profile, but not mandatory.</dd></div>
+          <div><dt>Optional</dt><dd>Available for a more detailed description.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="reference" aria-labelledby="fields-title">
+      <div class="reference-heading"><div><p class="eyebrow">Profile reference</p><h2 id="fields-title">Metadata elements</h2><p>Cardinality is relative to the immediate parent: for example, 0..n means zero or more. Selected attributes are the Comprehensive-mode selection; some controls are hidden in Simple mode.</p></div><a class="editor-link" href="index.html">Open editor <span aria-hidden="true">↗</span></a></div>
+      <p class="guide-intro">Choose <strong>Explore</strong> on any element to see what it describes, why it is useful and an XML example. Observations from the five included examples show where a path occurs; they do not establish the original selection reason. The profile does not record a separate selection rationale for every element.</p>
+      <div class="reference-controls">
+        <label for="profile-search">Search fields</label>
+        <input id="profile-search" type="search" placeholder="Name, ID, path or attribute" autocomplete="off">
+        <label for="profile-mode">Mode</label>
+        <select id="profile-mode"><option value="all">All fields</option><option value="simple">Simple</option><option value="comprehensive-only">Comprehensive only</option></select>
+        <p id="profile-count" role="status" aria-live="polite"></p>
+      </div>
+      <nav class="module-nav" aria-label="Metadata profile sections">
+        <a href="#document-description">Document</a><a href="#study-description">Study</a><a href="#file-description">File</a><a href="#data-description">Data</a><a href="#other-material">Other material</a>
+      </nav>
+      <div id="profile-reference"></div>
+      <p id="no-results" hidden>No matching fields. Try a different search or mode.</p>
+      <noscript>Enable JavaScript to view the generated metadata profile reference. The <a href="profiles/ddi-profile.md">full metadata profile</a> is also available.</noscript>
+    </section>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">A few important details</h2>
+      <ul>
+        <li>A related publication citation requires a title; a data fingerprint requires its value and type when the corresponding parent exists.</li>
+        <li>Language controls are limited to the paths selected in the profile. Language attributes elsewhere in imported XML are retained.</li>
+        <li>Variable external-link URI uses <code>ExtLink</code>, which DDI 2.6 deprecates; the control is retained for compatibility.</li>
+        <li>Simple-mode fields also appear in Comprehensive mode. Switching modes does not remove metadata that is hidden from the form.</li>
+      </ul>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="assets/unified-profile.js?v=dec5b001eb"></script>
+  <script src="assets/profile-guide.js?v=5f77452b8e"></script>
+  <script src="assets/documentation.js?v=ff5ba59531"></script>
+  <script src="assets/site-shell.js?v=8dbada3bd7"></script>
+</body>
+</html>

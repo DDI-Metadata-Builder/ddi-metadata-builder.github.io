@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<codeBook xmlns="ddi:codebook:2_5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="ddi:codebook:2_5 https://ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" version="2.5">
+	<docDscr>
+		<citation>
+			<titlStmt>
+				<titl xml:lang="en">DDI study level documentation for study ZA10100 GLES Cross-Section 2025, Post-Election</titl>
+			</titlStmt>
+			<rspStmt>
+				<AuthEnty xml:lang="en" affiliation="GESIS">GESIS - Leibniz Institute for the Social Sciences</AuthEnty>
+				<AuthEnty xml:lang="de" affiliation="GESIS">GESIS - Leibniz Institut für Sozialwissenschaften</AuthEnty>
+			</rspStmt>
+			<holdings xml:lang="en" URI="https://search.gesis.org/research_data/ZA10100?lang=en"/>
+			<holdings xml:lang="de" URI="https://search.gesis.org/research_data/ZA10100?lang=de"/>
+		</citation>
+	</docDscr>
+	<stdyDscr>
+		<citation>
+			<titlStmt>
+				<titl xml:lang="en">GLES Cross-Section 2025, Post-Election</titl>
+				<parTitl xml:lang="de">GLES Querschnitt 2025, Nachwahl</parTitl>
+				<IDNo xml:lang="en" agency="GESIS">ZA10100, Version 4.0.0</IDNo>
+				<IDNo xml:lang="de" agency="GESIS">ZA10100, Version 4.0.0</IDNo>
+				<IDNo xml:lang="en" agency="DOI">10.4232/5.ZA10100.4.0.0 </IDNo>
+				<IDNo xml:lang="de" agency="DOI">10.4232/5.ZA10100.4.0.0 </IDNo>
+			</titlStmt>
+			<rspStmt>
+				<AuthEnty xml:lang="en">GLES</AuthEnty>
+				<AuthEnty xml:lang="de">GLES</AuthEnty>
+				<othId xml:lang="en" affiliation="Universität Mannheim">Debus, Marc</othId>
+				<othId xml:lang="de" affiliation="Universität Mannheim">Debus, Marc</othId>
+				<othId xml:lang="en" affiliation="Freie Universität Berlin">Faas, Thorsten</othId>
+				<othId xml:lang="de" affiliation="Freie Universität Berlin">Faas, Thorsten</othId>
+				<othId xml:lang="en" affiliation="Goethe-Universität Frankfurt am Main">Roßteutscher, Sigrid</othId>
+				<othId xml:lang="de" affiliation="Goethe-Universität Frankfurt am Main">Roßteutscher, Sigrid</othId>
+				<othId xml:lang="en" affiliation="Universität Mannheim">Schoen, Harald</othId>
+				<othId xml:lang="de" affiliation="Universität Mannheim">Schoen, Harald</othId>
+				<othId xml:lang="en" affiliation="Goethe-Universität Frankfurt am Main">Roßteutscher, Sigrid</othId>
+				<othId xml:lang="de" affiliation="Goethe-Universität Frankfurt am Main">Roßteutscher, Sigrid</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Blumenberg, Manuela</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Blumenberg, Manuela</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Babst, Axel</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Babst, Axel</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Riebe, Frauke</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Riebe, Frauke</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Kratz, Sophia</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Kratz, Sophia</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Riebe, Frauke</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Riebe, Frauke</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Hoch, Michelle</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Hoch, Michelle</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Senghas, Marlon</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Senghas, Marlon</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Kratz, Sophia</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Kratz, Sophia</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Zimmermann, Anne Christine</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Zimmermann, Anne Christine</othId>
+				<othId xml:lang="en" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Ljuca, Minela</othId>
+				<othId xml:lang="de" affiliation="GESIS – Leibniz-Institut für Sozialwissenschaften">Ljuca, Minela</othId>
+			</rspStmt>
+			<distStmt>
+				<distrbtr xml:lang="en" abbr="GESIS" affiliation="GESIS - Leibniz Institute for the Social Sciences" URI="http://www.gesis.org/">GESIS Data Archive for the Social Sciences</distrbtr>
+				<distrbtr xml:lang="de" abbr="GESIS" affiliation="GESIS - Leibniz Institut für Sozialwissenschaften" URI="http://www.gesis.org/">GESIS Datenarchiv für Sozialwissenschaften</distrbtr>
+				<distDate date="2026" xml:lang="en"/>
+				<distDate date="2026" xml:lang="de"/>
+			</distStmt>
+			<verStmt>
+				<version xml:lang="en" date="2026" type="GESIS Data Archive Version">Version 4.0.0 (2026-08-12), , doi:10.4232/5.ZA10100.4.0.0 </version>
+				<version xml:lang="de" date="2026" type="GESIS Data Archive Version">Version 4.0.0 (2026-08-12), , doi:10.4232/5.ZA10100.4.0.0 </version>
+			</verStmt>
+			<holdings xml:lang="en" URI="https://search.gesis.org/research_data/ZA10100?lang=en"/>
+			<holdings xml:lang="de" URI="https://search.gesis.org/research_data/ZA10100?lang=de"/>
+		</citation>
+		<stdyInfo>
+			<subject>
+			</subject>
+			<abstract xml:lang="en" contentType="abstract">The GLES Cross-Section has a long tradition. Comparable cross-sectional surveys have been available to election researchers since 1994. As the cross-sections comprise a large number of questions, the background to voting decisions and voter turnout can be analyzed in depth. Due to the large number of cases, it is also possible to carry out meaningful analyses of subgroups of the electorate. The over-sampling of respondents from eastern Germany also allows east-west comparisons. 
+The content of the study is the observation and analysis of the attitudes, opinions and behaviors of both voters and non-voters. The questionnaire contains Module 6 of the Comparative Study of Electoral Systems (CSES) and is therefore internationally compatible. </abstract>
+			<abstract xml:lang="en" contentType="mixed">The German Longitudinal Election Study (GLES) is the central infrastructure project in Germany for the continuous collection and provision of high-quality data for national and international election research. The methodologically diverse surveys of the GLES make it possible to examine the political attitudes and behavior of potential voters and candidates. The GLES has been conducted in close cooperation between the German Society for Electoral Research (DGfW) and GESIS - Leibniz Institute for the Social Sciences since its inception.</abstract>
+			<abstract xml:lang="de" contentType="abstract">Der GLES-Querschnitt steht in einer langen Tradition. Seit 1994 stehen den Wahlforschenden vergleichbare Querschnittsbefragungen zur Verfügung. Da die Querschnitte eine große Fragenanzahl umfassen, können die Hintergründe der Wahlentscheidung und Wahlbeteiligung tiefgehend analysiert werden. Aufgrund der hohen Fallzahl ist es zudem möglich, aussagekräftige Analysen von Subgruppen der Wählerschaft durchzuführen. Das Oversampling von Befragten aus Ostdeutschland erlaubt ferner Ost-West-Vergleiche.  Inhalt der Studie ist die Beobachtung und Analyse der Einstellungen, Meinungen und Verhaltensweisen sowohl der Wähler:innen als auch der Nichtwähler:innen. Das Frageprogramm enthält das Modul 6 der Comparative Study of Electoral Systems (CSES) und ist damit international anschlussfähig. </abstract>
+			<abstract xml:lang="de" contentType="mixed">Die German Longitudinal Election Study (GLES) ist das zentrale Infrastrukturprojekt in Deutschland für die kontinuierliche Erhebung und Bereitstellung von qualitativ hochwertigen Daten für die nationale und internationale Wahlforschung. Die methodisch vielfältigen Umfragen der GLES ermöglichen die Untersuchung der politischen Einstellungen und Verhaltensweisen von Wahlberechtigten sowie der Kandidierenden. Die GLES wird seit Bestehen in enger Kooperation zwischen der Deutschen Gesellschaft für Wahlforschung (DGfW) und GESIS – Leibniz-Institut für Sozialwissenschaften durchgeführt. </abstract>
+			<sumDscr>
+				<collDate date="2025-02-24" event="start"/>
+				<collDate date="2025-04-23" event="end"/>
+				<nation xml:lang="en" abbr="DE">Germany</nation>
+				<anlyUnit xml:lang="en">
+Individual
+<concept vocab="AnalysisUnit" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/AnalysisUnit/2.1?languageVersion=en-2.1">Individual</concept>
+				</anlyUnit>
+				<anlyUnit xml:lang="de">
+Individuum
+<concept vocab="AnalysisUnit" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/AnalysisUnit/2.1?languageVersion=de-2.1.1">Individual</concept>
+				</anlyUnit>
+				<dataKind xml:lang="en">
+Numeric
+<concept vocab="GeneralDataFormat" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/GeneralDataFormat/2.0?languageVersion=en-2.0">Numeric</concept>
+				</dataKind>
+				<dataKind xml:lang="de">
+Numerisch
+<concept vocab="GeneralDataFormat" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/GeneralDataFormat/2.0?languageVersion=de-2.0.1">Numeric</concept>
+				</dataKind>
+			</sumDscr>
+		</stdyInfo>
+		<method>
+			<dataColl>
+				<timeMeth xml:lang="en">
+Cross-section
+<concept vocab="TimeMethod" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/TimeMethod/1.2?languageVersion=en-1.2">CrossSection</concept>
+				</timeMeth>
+				<timeMeth xml:lang="de">
+Querschnitt
+<concept vocab="TimeMethod" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/TimeMethod/1.2?languageVersion=de-1.2.1">CrossSection</concept>
+				</timeMeth>
+				<sampProc xml:lang="en">
+Probability: Stratified: Disproportional
+<concept vocab="SamplingProcedure" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/SamplingProcedure/1.1?languageVersion=en-1.1">Probability.Stratified.Disproportional</concept>
+				</sampProc>
+				<sampProc xml:lang="de">
+Wahrscheinlichkeitsauswahl: Disproportional geschichtete Zufallsauswahl
+<concept vocab="SamplingProcedure" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/SamplingProcedure/1.1?languageVersion=de-1.1.1">Probability.Stratified.Disproportional</concept>
+				</sampProc>
+				<collMode xml:lang="en">
+Self-administered questionnaire: Web-based (CAWI)
+<concept vocab="ModeOfCollection" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/4.0?languageVersion=en-4.0">SelfAdministeredQuestionnaire.CAWI</concept>
+				</collMode>
+				<collMode xml:lang="en">
+Self-administered questionnaire: Paper
+<concept vocab="ModeOfCollection" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/4.0?languageVersion=en-4.0">SelfAdministeredQuestionnaire.Paper</concept>
+				</collMode>
+				<collMode xml:lang="de">
+Selbstausgefüllter Fragebogen: Webbasiert (CAWI)
+<concept vocab="ModeOfCollection" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/4.0?languageVersion=de-4.0.1">SelfAdministeredQuestionnaire.CAWI</concept>
+				</collMode>
+				<collMode xml:lang="de">
+Selbstausgefüllter Fragebogen: Papier
+<concept vocab="ModeOfCollection" vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/4.0?languageVersion=de-4.0.1">SelfAdministeredQuestionnaire.Paper</concept>
+				</collMode>
+			</dataColl>
+		</method>
+		<dataAccs>
+			<useStmt>
+				<restrctn xml:lang="en">A - Data and documents are released for academic research and teaching.</restrctn>
+				<restrctn xml:lang="de">A - Daten und Dokumente sind für die akademische Forschung und Lehre freigegeben.</restrctn>
+			</useStmt>
+		</dataAccs>
+	</stdyDscr>
+</codeBook>

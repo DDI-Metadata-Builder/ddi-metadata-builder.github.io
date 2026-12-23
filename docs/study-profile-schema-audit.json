@@ -1,0 +1,3821 @@
+{
+  "schemaSources": [
+    {
+      "path": "schemas/XHTML/xhtml-attribs-1.xsd",
+      "sha256": "df9b863319b7a163a4936184774bf68ef35780ea0ef5223c931ab309036345d9",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-bdo-1.xsd",
+      "sha256": "f98e7b86388a1e0dbcc22efe720ceab7a7870e5145cc49fce5a4323dc239bcb5",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-blkphras-1.xsd",
+      "sha256": "eca528774918ca20eff979091bd0515b400b2b8756320449bff9a1642b84c05a",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-blkpres-1.xsd",
+      "sha256": "bb19e38bad469c6e0ad1ae9e19f9b5be9f759e5014964c7025b460204392d629",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-blkstruct-1.xsd",
+      "sha256": "eb4c1647b66da33f3dfbcf63d44cf9f77624fd7e6addb4cf0b5baa34be867c87",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-charent-1.xsd",
+      "sha256": "cbc508f5e577344c1ef4dd55981aa3a1cca44382983958196b5b2d6495491bfd",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-datatypes-1.xsd",
+      "sha256": "a02bb3af476a4b69877e50fccc93805d1d9754ebd617d8055dd09d1959467c01",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-framework-1.xsd",
+      "sha256": "c2b690d4bd4f33e5c830da303c33636ee0d2456bee6aff1b91275fe9dd9cd370",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-hypertext-1.xsd",
+      "sha256": "ba67aeaaba81f51806252d84cd6a37df3c6e3338be0be5c902dcff477a8ffbc0",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-inlphras-1.xsd",
+      "sha256": "1a63db655597643d911c6565a58ace1c6d7ed4d7aef1010afa1cb281144ae460",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-inlpres-1.xsd",
+      "sha256": "c6d3b5758f6a8ec783b4fae969e1d68f8f56229e515c266990beb28d64b53c7b",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-inlstruct-1.xsd",
+      "sha256": "bdfde961ec9194998454f6b557124f907c74ba72e7da4b303256c487b98f5e57",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-inlstyle-1.xsd",
+      "sha256": "e0945808136f1cc29a6a9cdcb3e063ff761771f84f69e5e94809f84a3250ffb5",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-list-1.xsd",
+      "sha256": "f210da9facc9a120a0015aa8df2e8d130ed8cddc2e8bfa037c6adf0c61fe04ae",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-notations-1.xsd",
+      "sha256": "e0b11c09d08778248dc0e564ce75556293365bf4041839ca59ea55900f6806e8",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-pres-1.xsd",
+      "sha256": "ed050beaad3a9d064f4493b45610350d0c39780395ee367010e7efeb9af0e854",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-table-1.xsd",
+      "sha256": "57907a2e9017542ad225ebb8e50b96d1805fe7afc19443dd2c9ada506707afde",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/XHTML/xhtml-text-1.xsd",
+      "sha256": "b36234ee51a940908ae0e85896533fb797cc079006f4ca364a65886d098b4310",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/codebook.xsd",
+      "sha256": "89e054d2fa015efc9907471761d76f87150175aaf9ae25f01e93f2dbe4c46d59",
+      "targetNamespace": "ddi:codebook:2_6"
+    },
+    {
+      "path": "schemas/dc.xsd",
+      "sha256": "cb06610457a2d840e8ad5ff6c312ef319e95f0d969791c852ed069b1ee8b50a8",
+      "targetNamespace": "http://purl.org/dc/elements/1.1/"
+    },
+    {
+      "path": "schemas/dcmitype.xsd",
+      "sha256": "4980845d0bedcf45e707fa64eb47492ae4f95ac4ae42f5c3c68b58c0bc9e8e49",
+      "targetNamespace": "http://purl.org/dc/dcmitype/"
+    },
+    {
+      "path": "schemas/dcterms.xsd",
+      "sha256": "d23102baf91c8df732f52a230f5fbf5307313ac9112d1374a038c297b2d42e96",
+      "targetNamespace": "http://purl.org/dc/terms/"
+    },
+    {
+      "path": "schemas/ddi-xhtml11-model-1.xsd",
+      "sha256": "35b07a624dc24e5b35b559f9f3b5e4196807687ca00e8be9638005c1b464a296",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/ddi-xhtml11-modules-1.xsd",
+      "sha256": "8a54cf91b26a10bcfaf59773999081da0b22ab391f1199f4ae4c6ab266622354",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/ddi-xhtml11.xsd",
+      "sha256": "04b45454542fe3fb2e4e7b64c8b093a0fcee54b9beabf25c87b9a9ffce3721a2",
+      "targetNamespace": "http://www.w3.org/1999/xhtml"
+    },
+    {
+      "path": "schemas/xml.xsd",
+      "sha256": "ad5f82bf7c0f87b802e3d75f0bcfa59bcd207dd90c0eaa749e51c8c6dbf7e523",
+      "targetNamespace": "http://www.w3.org/XML/1998/namespace"
+    }
+  ],
+  "principalFields": [
+    {
+      "path": "/codeBook/stdyDscr/citation/titlStmt/titl",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "titlStmt",
+          "minimum": 1,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "titlStmt",
+          "element": "titl",
+          "minimum": 1,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/titlStmt/subTitl",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "titlStmt",
+          "minimum": 1,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "titlStmt",
+          "element": "subTitl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/titlStmt/altTitl",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "titlStmt",
+          "minimum": 1,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "titlStmt",
+          "element": "altTitl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/titlStmt/parTitl",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "titlStmt",
+          "minimum": 1,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "titlStmt",
+          "element": "parTitl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/titlStmt/IDNo",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "titlStmt",
+          "minimum": 1,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "titlStmt",
+          "element": "IDNo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}agency",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/rspStmt/AuthEnty",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "rspStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "rspStmt",
+          "element": "AuthEnty",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}affiliation",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}abbr",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}agentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}typeOfAgentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}isPersistentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}boolean"
+        },
+        {
+          "name": "{}agentType",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "organization",
+            "individual"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/rspStmt/othId",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "rspStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "rspStmt",
+          "element": "othId",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}affiliation",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}abbr",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}agentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}typeOfAgentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}isPersistentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}boolean"
+        },
+        {
+          "name": "{}agentType",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "organization",
+            "individual"
+          ]
+        },
+        {
+          "name": "{}role",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}type",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/prodStmt/producer",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "prodStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "prodStmt",
+          "element": "producer",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}affiliation",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}abbr",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}agentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}typeOfAgentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}isPersistentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}boolean"
+        },
+        {
+          "name": "{}agentType",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "organization",
+            "individual"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/prodStmt/prodDate",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "prodStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "prodStmt",
+          "element": "prodDate",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}date",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/prodStmt/prodPlac",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "prodStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "prodStmt",
+          "element": "prodPlac",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/prodStmt/fundAg",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "prodStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "prodStmt",
+          "element": "fundAg",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}affiliation",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}abbr",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}agentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}typeOfAgentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}isPersistentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}boolean"
+        },
+        {
+          "name": "{}agentType",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "organization",
+            "individual"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/prodStmt/grantNo",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "prodStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "prodStmt",
+          "element": "grantNo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}agency",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}role",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/prodStmt/copyright",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "prodStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "prodStmt",
+          "element": "copyright",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/distStmt/distrbtr",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "distStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "distStmt",
+          "element": "distrbtr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}affiliation",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}abbr",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}agentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}typeOfAgentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}isPersistentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}boolean"
+        },
+        {
+          "name": "{}agentType",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "organization",
+            "individual"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/distStmt/contact",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "distStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "distStmt",
+          "element": "contact",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}affiliation",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}agentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}typeOfAgentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}isPersistentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}boolean"
+        },
+        {
+          "name": "{}agentType",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "organization",
+            "individual"
+          ]
+        },
+        {
+          "name": "{}email",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/distStmt/depositr",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "distStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "distStmt",
+          "element": "depositr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}affiliation",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}abbr",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}agentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}typeOfAgentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}isPersistentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}boolean"
+        },
+        {
+          "name": "{}agentType",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "organization",
+            "individual"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/distStmt/depDate",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "distStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "distStmt",
+          "element": "depDate",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}date",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/distStmt/distDate",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "distStmt",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "distStmt",
+          "element": "distDate",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}date",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/serStmt/serName",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "serStmt",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "serStmt",
+          "element": "serName",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/serStmt/serInfo",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "serStmt",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "serStmt",
+          "element": "serInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/verStmt/version",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "verStmt",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "verStmt",
+          "element": "version",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}date",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}type",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/biblCit",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "biblCit",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/citation/holdings",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "citation",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "citation",
+          "element": "holdings",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}URI",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/subject/keyword",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "subject",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "subject",
+          "element": "keyword",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}vocab",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabURI",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabInstanceURI",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabInstanceCodeTerm",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/subject/topcClas",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "subject",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "subject",
+          "element": "topcClas",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}vocab",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabURI",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabInstanceURI",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabInstanceCodeTerm",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/abstract",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "abstract",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/sumDscr/timePrd",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "sumDscr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sumDscr",
+          "element": "timePrd",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}event",
+          "use": "optional",
+          "type": null,
+          "default": "single",
+          "enumeration": [
+            "start",
+            "end",
+            "single"
+          ]
+        },
+        {
+          "name": "{}date",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/sumDscr/collDate",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "sumDscr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sumDscr",
+          "element": "collDate",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}event",
+          "use": "optional",
+          "type": null,
+          "default": "single",
+          "enumeration": [
+            "start",
+            "end",
+            "single"
+          ]
+        },
+        {
+          "name": "{}date",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/sumDscr/nation",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "sumDscr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sumDscr",
+          "element": "nation",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}abbr",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/sumDscr/geogCover",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "sumDscr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sumDscr",
+          "element": "geogCover",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/sumDscr/geogUnit",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "sumDscr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sumDscr",
+          "element": "geogUnit",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/sumDscr/anlyUnit",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "sumDscr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sumDscr",
+          "element": "anlyUnit",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/sumDscr/universe",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "sumDscr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sumDscr",
+          "element": "universe",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}clusion",
+          "use": "optional",
+          "type": null,
+          "default": "I",
+          "enumeration": [
+            "I",
+            "E"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/stdyInfo/sumDscr/dataKind",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "stdyInfo",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyInfo",
+          "element": "sumDscr",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sumDscr",
+          "element": "dataKind",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/method/dataColl/timeMeth",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "method",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "method",
+          "element": "dataColl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataColl",
+          "element": "timeMeth",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/method/dataColl/dataCollector",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "method",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "method",
+          "element": "dataColl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataColl",
+          "element": "dataCollector",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}affiliation",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}abbr",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}agentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}typeOfAgentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}isPersistentIdentifier",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}boolean"
+        },
+        {
+          "name": "{}agentType",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "organization",
+            "individual"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/method/dataColl/sampProc",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "method",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "method",
+          "element": "dataColl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataColl",
+          "element": "sampProc",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/method/dataColl/collMode",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "method",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "method",
+          "element": "dataColl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataColl",
+          "element": "collMode",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/method/dataColl/sources/dataSrc",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "method",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "method",
+          "element": "dataColl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataColl",
+          "element": "sources",
+          "minimum": 0,
+          "effectiveMaximum": 1,
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "sources",
+          "element": "dataSrc",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "choice",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            },
+            {
+              "id": "0.0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/dataAccs/typeOfAccess",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "dataAccs",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataAccs",
+          "element": "typeOfAccess",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}vocab",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabURI",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabInstanceURI",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}vocabInstanceCodeTerm",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/dataAccs/license",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "dataAccs",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataAccs",
+          "element": "license",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}URI",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}type",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "data",
+            "metadata"
+          ]
+        },
+        {
+          "name": "{}scope",
+          "use": "optional",
+          "type": null,
+          "enumeration": [
+            "study",
+            "question"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/dataAccs/notes",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "dataAccs",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataAccs",
+          "element": "notes",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}type",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}subject",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}level",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/dataAccs/useStmt/restrctn",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "dataAccs",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataAccs",
+          "element": "useStmt",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "useStmt",
+          "element": "restrctn",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/dataAccs/useStmt/citReq",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "dataAccs",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataAccs",
+          "element": "useStmt",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "useStmt",
+          "element": "citReq",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/dataAccs/useStmt/conditions",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "dataAccs",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "dataAccs",
+          "element": "useStmt",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "useStmt",
+          "element": "conditions",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/othrStdyMat/relPubl",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "othrStdyMat",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "othrStdyMat",
+          "element": "relPubl",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/othrStdyMat/relStdy",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "othrStdyMat",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "othrStdyMat",
+          "element": "relStdy",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/othrStdyMat/relMat",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "othrStdyMat",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "othrStdyMat",
+          "element": "relMat",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        }
+      ]
+    },
+    {
+      "path": "/codeBook/stdyDscr/notes",
+      "contexts": [
+        {
+          "parent": "codeBook",
+          "element": "stdyDscr",
+          "minimum": 1,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        },
+        {
+          "parent": "stdyDscr",
+          "element": "notes",
+          "minimum": 0,
+          "effectiveMaximum": "unbounded",
+          "particles": [
+            {
+              "id": "0",
+              "kind": "sequence",
+              "minOccurs": 1,
+              "maxOccurs": 1
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "{http://www.w3.org/XML/1998/namespace}lang",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}language"
+        },
+        {
+          "name": "{}type",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}subject",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        },
+        {
+          "name": "{}level",
+          "use": "optional",
+          "type": "{http://www.w3.org/2001/XMLSchema}string"
+        }
+      ]
+    }
+  ]
+}

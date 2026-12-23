@@ -30,7 +30,11 @@
   const knownAttributesFor = definition => definition && definition.attributes || [];
   const attributeRule = (definition, attribute) => knownAttributesFor(definition).find(rule => rule.name === keyForAttribute(attribute));
   const countChildren = (parent, key, localNameFallback = false) => [...parent.children].filter(child => keyForNode(child) === key || (localNameFallback && parseKey(key).localName === child.localName)).length;
-  const maxReached = (parent, rule) => rule.maxOccurs !== 'unbounded' && countChildren(parent, rule.element) >= rule.maxOccurs;
+  // A leaf's occurrence is multiplied by enclosing particles. In particular,
+  // concept/citation inside a repeated choice is repeatable despite leaf max=1.
+  const effectiveMaximum = rule => (rule.groups || []).reduce((max, group) =>
+    max === 'unbounded' || group.maxOccurs === 'unbounded' ? 'unbounded' : max * group.maxOccurs, rule.maxOccurs);
+  const maxReached = (parent, rule) => effectiveMaximum(rule) !== 'unbounded' && countChildren(parent, rule.element) >= effectiveMaximum(rule);
 
   function choiceMaxReached(parent, definition, candidate) {
     const rules = rulesFor(definition);
@@ -91,7 +95,7 @@
       }
       const attributes = [...node.attributes];
       for (const attribute of attributes) {
-        if (!attributeRule(definition, attribute) && attribute.namespaceURI !== 'http://www.w3.org/2000/xmlns/') {
+        if (!attributeRule(definition, attribute) && attribute.namespaceURI !== 'http://www.w3.org/2000/xmlns/' && !(attribute.namespaceURI === 'http://www.w3.org/2001/XMLSchema-instance' && attribute.localName === 'schemaLocation')) {
           warnings.push(path + '/@' + attribute.name + ': undeclared attribute is preserved unchanged.');
         }
       }
@@ -105,21 +109,23 @@
       const children = [...node.children];
       const rules = rulesFor(definition);
       const positions = new Map(rules.filter(rule => rule.element).map((rule, index) => [rule.element, index]));
-      let previousPosition = -1;
+      let previousPosition = -1, previousRule = null;
       for (const child of children) {
         const childRule = ruleForChild(definition, child, localNameFallback);
         const anyRule = rules.find(rule => acceptsAny(rule, child));
         if (!childRule && !anyRule) warnings.push(path + '/' + child.localName + ': child is not represented by this generated metadata and is preserved unchanged.');
         if (childRule) {
           const position = positions.get(childRule.element);
-          if (position < previousPosition) errors.push(path + ': child order is invalid near <' + child.localName + '>.');
-          previousPosition = Math.max(previousPosition, position);
+          const repeatedChoice = previousRule && (childRule.groups || []).some(group => group.kind === 'choice' && group.maxOccurs === 'unbounded' && (previousRule.groups || []).some(other => other.id === group.id));
+          if (position < previousPosition && !repeatedChoice) errors.push(path + ': child order is invalid near <' + child.localName + '>.');
+          previousPosition = position;
+          previousRule = childRule;
         }
       }
       for (const rule of rules.filter(rule => rule.element)) {
         const count = countChildren(node, rule.element, localNameFallback);
         if (count < rule.minOccurs) errors.push(path + ': ' + labelForKey(rule.element) + ' requires at least ' + rule.minOccurs + ' occurrence(s).');
-        if (rule.maxOccurs !== 'unbounded' && count > rule.maxOccurs) errors.push(path + ': ' + labelForKey(rule.element) + ' permits at most ' + rule.maxOccurs + ' occurrence(s).');
+        if (effectiveMaximum(rule) !== 'unbounded' && count > effectiveMaximum(rule)) errors.push(path + ': ' + labelForKey(rule.element) + ' permits at most ' + effectiveMaximum(rule) + ' occurrence(s).');
       }
       const choiceGroups = new Map();
       for (const rule of rules.filter(rule => rule.element)) {

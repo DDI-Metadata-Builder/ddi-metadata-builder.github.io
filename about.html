@@ -16,13 +16,40 @@
   <style>
     :root{--ink:#17243f;--muted:#667085;--line:#d9e1eb;--blue:#0b65d8;--aqua:#25bfb8;--purple:#7153c5;--navy:#102750;--soft:#f7f9fc}*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}header{position:relative;min-height:84px;padding:16px 36px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 12px #1027500b}header::after{position:absolute;right:0;bottom:-4px;left:0;height:4px;background:linear-gradient(90deg,var(--blue) 0 36%,var(--aqua) 36% 63%,#d5edf0 63%);content:""}.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}.mark-frame{display:block;width:50px;height:50px;overflow:hidden;border-radius:14px;box-shadow:0 3px 8px #1027501f}.mark{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;transform:translateY(-2px) scale(1.15);transform-origin:center}.brand h1{margin:0;font-size:17px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}main{max-width:900px;margin:0 auto;padding:52px 30px 64px}h1{font-size:34px;letter-spacing:-.04em;margin:0 0 10px}h2{border-left:4px solid var(--blue);font-size:21px;margin:42px 0 10px;padding:3px 0 3px 12px}h2:nth-of-type(3n+2){border-color:var(--aqua)}h2:nth-of-type(3n){border-color:var(--purple)}h3{font-size:16px;margin:28px 0 8px}p{margin:0 0 14px;color:#344054}a{color:#0b65d8}li{margin:5px 0;color:#344054}.lead{font-size:18px;color:#475467;max-width:760px}.rule{border:0;border-top:1px solid var(--line);margin:35px 0}.site-footer{padding:28px 36px 22px;background:#eef3f9;border-top:1px solid var(--line);color:#475467}.footer-inner{max-width:1400px;margin:auto}.footer-top{display:flex;justify-content:center}.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 17px}.footer-links a{font-size:12px;text-decoration:none}.footer-links a:hover{text-decoration:underline}.footer-bottom{margin-top:20px;padding-top:14px;border-top:1px solid #d6e0ed;font-size:11px;color:#667085;text-align:center}@media(max-width:640px){header,.site-footer{padding-left:20px;padding-right:20px}main{padding:38px 20px 48px}h1{font-size:29px}.footer-links{justify-content:center}}
   </style>
-  <link rel="stylesheet" href="assets/site-shell.css">
+  <style>
+    .updates-panel{margin:28px 0 8px;padding:24px 26px;border:1px solid #d6e8e9;border-radius:14px;background:linear-gradient(135deg,#f6fbff,#f1faf8);box-shadow:0 4px 18px #10275008}
+    .updates-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    .updates-heading h2{margin:0;padding:0;border:0;color:#18355e;font-size:23px;letter-spacing:-.025em}
+    .updates-date{padding:4px 9px;border:1px solid #d6e6e9;border-radius:6px;background:#fff;color:#42727d;font-size:11px;font-weight:750;white-space:nowrap}
+    .updates-intro{margin:8px 0 18px;color:#53687b;font-size:13px}
+    .updates-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .update-item{padding:13px 15px;border:1px solid #e1ecee;border-radius:9px;background:#fff}
+    .update-item h3{margin:0 0 4px;color:#24566b;font-size:13px;line-height:1.35}
+    .update-item p{margin:0;color:#5a6c79;font-size:12px;line-height:1.5}
+    .updates-panel a{text-underline-offset:2px}
+    @media(max-width:600px){.updates-panel{padding:20px}.updates-grid{grid-template-columns:1fr}}
+  </style>
+  <link rel="stylesheet" href="assets/site-shell.css?v=a1cfaa600f">
 </head>
 <body data-page="about">
   <div data-site-header></div>
   <main>
     <h1>About DDI Codebook Studio</h1>
     <p class="lead">An interactive, browser-based interface for creating structured metadata based on the Data Documentation Initiative (DDI) standard.</p>
+    <section class="updates-panel" aria-labelledby="updates-title" id="updates">
+      <div class="updates-heading"><h2 id="updates-title">Updates</h2><time class="updates-date" datetime="2026-12-23">23 December 2026</time></div>
+      <p class="updates-intro">A look at the features currently available in DDI Codebook Studio.</p>
+      <div class="updates-grid">
+        <div class="update-item"><h3>Broader metadata coverage</h3><p>Describe documents, studies, data files, variables and related materials using the fields selected in the application profile. Comprehensive mode offers a wider selection; it is not the complete DDI Codebook.</p></div>
+        <div class="update-item"><h3>Multilingual metadata</h3><p>Add language tags to selected descriptive fields and repeat elements for content in different languages. The editor does not automatically translate metadata.</p></div>
+        <div class="update-item"><h3>Controlled-vocabulary information</h3><p>Record vocabulary names, URIs and selected concept details where supported, helping make classifications and terms more consistent. Values are entered in the form.</p></div>
+        <div class="update-item"><h3>Explore practical examples</h3><p>Load examples from ICPSR, Dataverse, IPUMS, PEF and GESIS to see how different organisations describe their data.</p></div>
+        <div class="update-item"><h3>Metadata documentation</h3><p>Explore the <a href="documentation.html">metadata profile</a> by field, including DDI paths, requirements, explanations and examples.</p></div>
+        <div class="update-item"><h3>Flexible, repeatable elements</h3><p>Add and remove supported repeated fields and blocks as needed. Imported repetitions remain available, subject to the selected mode and schema rules.</p></div>
+        <div class="update-item"><h3>Import and preserve existing XML</h3><p>Load DDI Codebook XML, including 2.5 files, with a compatibility notice. Unedited XML outside the form is preserved for export.</p></div>
+        <div class="update-item"><h3>Preview and structural checks</h3><p>Review live XML or JSON and run profile and selected structural checks before export. These checks do not replace full schema or repository validation.</p></div>
+      </div>
+    </section>
     <hr class="rule">
     <h2>Overview</h2>
     <p>The DDI Codebook Studio helps researchers, research data managers, data stewards, students, and other users describe research data in a consistent, machine-readable format without needing extensive prior knowledge of DDI, XML, or metadata engineering.</p>
@@ -35,19 +62,35 @@
     <p>Fields use understandable labels and display the corresponding DDI paths, allowing users to focus on metadata meaning rather than XML syntax.</p>
     <h3>Simple and comprehensive modes</h3>
     <p>Simple mode focuses on a small set of common metadata elements. Comprehensive mode provides a richer description, including study and dataset identification, creators and distributors, data collection, coverage, access conditions, files, variables, categories, and related resources.</p>
+    <p>The metadata fields in both modes were selected by reviewing real-world examples and relevant research. Comprehensive mode is a selected subset designed to meet many common documentation needs; it does not include every element in DDI Codebook. For details of the metadata profile, see <a href="documentation.html">Documentation</a>.</p>
     <h3>Import, validation, and export</h3>
     <p>Users can import supported XML or JSON metadata, edit the mapped fields, review a live XML/JSON preview, run structural DDI checks, and download the result for further validation, repository submission, transformation, or archiving.</p>
+    <h2>Using the editor</h2>
+    <h3>Start a record or load existing metadata</h3>
+    <p>Open the <a href="index.html">editor</a> to start a new record. To explore the interface, choose <strong>Load example</strong> and select an ICPSR, Dataverse, IPUMS, PEF, or GESIS example. Loading an example replaces the current record in the editor.</p>
+    <p>To continue working with existing metadata, choose <strong>Import XML / JSON</strong> and select a DDI Codebook XML file or a JSON file exported by this editor. Import one <code>codeBook</code> record at a time. The message beside the import controls reports whether the file was loaded.</p>
+    <h3>Choose a mode and describe the data</h3>
+    <p>Use <strong>Simple</strong> for a smaller set of fields or <strong>Comprehensive</strong> for the full selection in this application profile. Switch modes at any time: information hidden in the selected mode remains in the current record.</p>
+    <p>Use the tabs to move between the document, study, files, variables, and related materials. Related materials are available in Comprehensive mode. An asterisk marks a required field. DDI paths below fields identify where values belong; select the <strong>?</strong> icon for the corresponding DDI documentation.</p>
+    <p>Use an <strong>Add</strong> control where available to create another field or block. Additional instances can be removed with the trash icon. To describe variables, open <strong>Data Description</strong> and select <strong>Add Variable</strong>; categories can be added within a variable.</p>
+    <h3>Working with imported XML</h3>
+    <p>The editor is designed around DDI Codebook 2.6. Older Codebook files, including 2.5, can be loaded with a notice; the form and structural checks use 2.6 rules, which may differ from the original version. Import does not automatically change the original version or namespace.</p>
+    <p>The imported XML remains the source for XML export. Elements, attributes, and repeated instances that are not shown in the form are retained when untouched. To inspect the complete imported structure, switch to <strong>Comprehensive</strong> and open <strong>Advanced XML</strong>. The raw XML editor is available there; <strong>Apply XML</strong> replaces the current in-browser document with the parsed content.</p>
+    <h3>Review, validate, and save</h3>
+    <p>The live preview updates as you edit. Choose <strong>XML</strong> or <strong>JSON</strong> to review the corresponding output, then use <strong>Copy</strong> or the download button below the preview. The top <strong>Download XML</strong> button always downloads XML.</p>
+    <p>Select <strong>Validate XML</strong> to check well-formedness, selected 2.6 structural rules, and the Studio profile requirements. These checks are not complete W3C XML Schema validation or repository-specific validation. Review the messages and use the destination repository’s validator when required.</p>
+    <p>Use <strong>Clear</strong> to start over after confirmation. Download your work before clearing it or loading a different file or example.</p>
     <h2>Purpose</h2>
     <p>DDI contains many elements, attributes, relationships, and levels of description. This tool lowers the entry barrier by presenting selected elements in a user-friendly form, connecting them to concrete research-data questions, and generating metadata automatically.</p>
     <p>It supports FAIR-oriented practices by helping create richer, more consistent, machine-readable documentation. The tool does not make a dataset FAIR by itself, but it can support FAIR data publication and preservation workflows.</p>
     <h2>Development and acknowledgements</h2>
     <p>DDI Codebook Studio is independently developed by Xiaoyao Han. Its development takes place in the context of work connected with DIW Berlin and KonsortSWD. These affiliations describe the development context only and do not assert institutional or project copyright ownership or endorsement.</p>
     <h2>Future development</h2>
-    <p>Potential developments include support for DDI Lifecycle and DDI-CDI, reusable templates, multilingual entry, controlled vocabularies, repository APIs, direct repository submission, and comparison of uploaded metadata with generated DDI structures.</p>
+    <p>Potential developments include support for DDI Lifecycle and DDI-CDI, reusable templates, expanded multilingual workflows, controlled-vocabulary integrations, repository APIs, direct repository submission, and comparison of uploaded metadata with generated DDI structures.</p>
     <h2>Feedback and contributions</h2>
-    <p>Feedback on supported elements, usability, validation rules, and future features is welcome. Please use the <a href="https://github.com/DDI-Metadata-Builder/ddi-metadata-builder.github.io/issues" target="_blank" rel="noopener noreferrer">GitHub issue tracker</a> to report problems or suggest improvements.</p>
+    <p>Feedback on supported elements, usability, validation rules, and future features is welcome. Use the <a href="feedback.html">feedback form</a> to share a problem, suggestion or use case.</p>
   </main>
   <div data-site-footer></div>
-  <script src="assets/site-shell.js"></script>
+  <script src="assets/site-shell.js?v=8dbada3bd7"></script>
 </body>
 </html>

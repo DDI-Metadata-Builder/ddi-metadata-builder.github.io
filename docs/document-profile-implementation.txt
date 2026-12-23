@@ -1,0 +1,31 @@
+Document Description profile implementation
+
+Sources: profiles/ddi-profile.md (DOC01–DOC12 and document container constraints)
+         profiles/ui-specification.md (Document Description groups/components/modes)
+
+Regenerate after editing either source:
+  python3 scripts/generate-document-profile.py
+
+The compiler checks IDs, UI references, nesting, repeatability, mode availability
+for mandatory fields, all selected attributes and cardinalities against the local
+DDI 2.6 XSD metadata. It fails on conflicts instead of silently adopting draft rules.
+Generated output: assets/document-profile.json and assets/document-profile.js.
+Only the document portion of these source files is implemented in this change.
+
+Blank mode assignments preserve the established Simple fields DOC01, DOC03, DOC09.
+All 12 field types appear in Comprehensive. Attributes belong to each repeated
+instance; language remains a compact control. Dates retain separate display text
+and @date (year/month/day precision); editing one does not rewrite the other.
+verStmt and docDscr can repeat independently. Blank new entries remain drafts until
+edited. XML remains authoritative, including imported unexposed content and markup.
+
+The existing first-document form is hidden as a compatibility adapter for legacy
+JSON/example workflows; the visible form is driven by generated configuration.
+Document profile validation is separate from the existing schema-aware checker.
+Complete XSD validation is exercised in the local test suite, not claimed by the UI.
+
+Tests:
+  python3 -m unittest discover -s tests -p 'test_*.py' -v
+  tests/document-profile-tests.html: Run document tests
+  tests/study-integration-tests.html: Run integration tests
+Browser-exported XSD fixture: tests/fixtures/document-profile-generated.xml.

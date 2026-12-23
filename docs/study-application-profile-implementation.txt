@@ -1,0 +1,40 @@
+Study Description application profile — 2026-12-14
+
+Authoritative sources: profiles/ddi-profile.md and profiles/ui-specification.md.
+Generate with: python3 scripts/generate-study-application-profile.py
+Generated configuration: assets/study-application-profile.json / .js.
+Runtime: assets/study-application-editor.js reuses the document field, language,
+help-link, repeat/add/remove components and assets/document-profile-editor.css.
+The existing XML-backed Store is shared, so editing preserves imported data.
+
+Comprehensive mode contains STD01–STD44. Blank mode assignments preserve the
+existing Simple selection (21 element paths plus the identifier agency attribute).
+Seven paths outside the new profile remain Simple-only, derived from the existing
+compatibility form and XML bindings; Comprehensive does not expose them.
+The previous form remains hidden as an adapter for legacy JSON and example loading.
+Old study-simple-profile assets/tests remain historical Store regression coverage;
+they no longer define the live Study UI or its profile validation.
+
+XSD verification corrected the Creator attributes to agentIdentifier and
+ typeOfAgentIdentifier in the source profile, with an explicit note. Effective
+concept cardinalities include the unbounded enclosing choice group; concepts can
+repeat. Series URI edits serStmt/@URI; holdings URLs edit holdings/@URI. Structured
+dates and human-readable text are independent. Imported non-profile content and
+unknown attributes are preserved rather than silently migrated or deleted.
+
+UI refinement after user review:
+- Main sections are flat, never nested coloured cards.
+- XML-only citation/stdyInfo/method wrappers retain repeat identity without frames.
+- Actual nested blocks use lightweight headings, and concepts remain beneath their
+  own parent value. Related publication title and identifiers stay together.
+- Stable aqua/purple/blue colours apply to every main group.
+- Single inputs span their full group; attribute grids use two aligned columns.
+- Only additional repeated entries show the template's small trash icon.
+
+Validation:
+- tests/study-application-tests.html: 17 browser integration tests.
+- tests/document-profile-tests.html: 11 document UI/data regression tests.
+- tests/study-integration-tests.html: 9 cross-module regression tests.
+- python3 -m unittest discover -s tests -p 'test_*.py' -q: 23 tests.
+- Complete and repeated browser-generated Study fixtures both pass the complete
+  local DDI 2.6 XSD. Fixtures: tests/fixtures/study-application-generated.json.

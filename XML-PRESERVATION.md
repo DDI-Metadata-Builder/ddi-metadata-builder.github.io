@@ -20,7 +20,7 @@ The existing **Validate XML** action checks XML syntax plus selected DDI-Codeboo
 
 - The Phase 1 form exposes only its existing supported fields. Unsupported nodes are retained but are not yet editable through the form.
 - Editing a text field that itself contains mixed inline XML replaces the content of that edited field. Untouched mixed content is preserved.
-- A document whose root is `<codeBook>` but whose namespace/version is not DDI-Codebook 2.6 is preserved, but is identified as outside the 2.6 validation scope.
+- Older DDI Codebook 2.x documents are opened with the 2.6 editor and checked against 2.6 rules, which may differ from their original version. Their original namespace, version, and unsupported XML are preserved; no automatic migration is applied.
 - Full schema-driven XML-tree editing, addition, and deletion are later phases; this implementation does not claim complete XSD validation or complete schema-generated forms.
 
 ## Tests

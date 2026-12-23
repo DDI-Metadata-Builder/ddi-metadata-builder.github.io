@@ -187,3 +187,15 @@ The bundled DDI-Codebook 2.6 schema and documentation in
 `ddi-c_2-6_2026-04-15/` are third-party materials. They remain subject to the
 included [CC BY 4.0 license](ddi-c_2-6_2026-04-15/license.txt); attribution
 and other applicable terms for those materials must be retained.
+
+## Profile configuration
+
+After changing `profiles/ddi-profile.md` or `profiles/ui-specification.md`, run:
+
+```sh
+python3 scripts/generate-profiles.py
+```
+
+The shared parser validates both sources and the local DDI 2.6 schema before generating the unified profile and existing browser-compatible configurations. To check for stale generated files without writing them, run `python3 scripts/generate-profiles.py --check`. Existing module-specific generator commands delegate to the same entry point. Blank Mode cells preserve the existing mode selections. The browser loads the unified configuration directly; its render sections retain the existing module layouts, mode assignments and interactions.
+
+The Documentation element guide uses explanations from `profiles/element-guide.json` and path-matched excerpts from the five files in `examples/`. The same generation command refreshes `assets/profile-guide.js` and checks that every profile element has a guide entry. Illustrative examples for paths not found in those files are marked as such in the generated guide.

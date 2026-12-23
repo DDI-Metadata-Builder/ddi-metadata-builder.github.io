@@ -1,0 +1,39 @@
+File Description, Data Description and Other Related Material
+
+Sources: profiles/ddi-profile.md and profiles/ui-specification.md.
+Regenerate configuration with: python3 scripts/generate-remaining-profiles.py
+The generator checks selected XSD paths, attributes, cardinalities, UI references,
+repeatability and explicit parent/child modes. It reads the new Description column
+and intermediate heading descriptions. Descriptions are UI text only.
+
+The new forms share the existing document components and stylesheet. XML wrappers
+remain flat; first instances have no trash icon. Language controls retain the
+compact template. Existing Simple fields and external-link controls remain
+available; newly selected fields use Comprehensive when Mode is unassigned.
+Additional imported fileTxt instances remain editable without adding fileTxt UI.
+Unsupported XML, rich content and legacy material attributes remain preserved.
+
+IDs are checked for uniqueness, typed references select existing targets, ID
+renames update references, and removal of referenced repeated items requests
+confirmation before clearing references. Counts reject negative/fractional values.
+Fingerprint type, variable name, statistic type and material level have conditional
+required validation. Questions serialize in qstnLit; category missing maps to Y/N.
+Schema order is independent of visual order, including required fingerprint values.
+
+Verification:
+- tests/remaining-profile-tests.html: 14 passed, 0 failed (including desktop and
+  390px alignment, repeats, references, modes, preservation and JSON roundtrip).
+- tests/test_remaining_profiles.py: 7 passed, including validation of four actual
+  browser-exported XML samples against the complete local DDI 2.6 XSD.
+- Document browser regression: 11 passed, 0 failed.
+- JavaScript syntax checked.
+- Full Python suite: 30 tests; 4 failures and 3 errors remain in the existing
+  Study application-profile tests because the authoritative Study table contains
+  personalID/typeOfPersonalID, which are unsupported by the local DDI 2.6 XSD.
+  Existing generated Study configuration uses agentIdentifier/typeOfAgentIdentifier.
+  Study metadata and its generated configuration were not regenerated in this task.
+- Full Study browser regression could not be confirmed because those browser test
+  tabs timed out. No passing result is claimed for that suite.
+
+The two existing profile generators now accept both seven- and eight-column UI
+rows. The remaining-profile generator is independent of the Study source conflict.
