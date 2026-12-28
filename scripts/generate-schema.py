@@ -166,19 +166,22 @@ class SchemaCompiler:
             result["memberTypes"] = [self.key_name(source.resolve_qname(item)) for item in union.get("memberTypes", "").split()]
         return result
 
-    def particle(self, source: SchemaSource, node: ET.Element, inherited_min: int | str = 1, inherited_max: int | str = 1) -> dict[str, Any] | None:
+    def particle(self, source: SchemaSource, node: ET.Element, groups: frozenset[tuple[str, str]] = frozenset()) -> dict[str, Any] | None:
         if node.tag not in {XSD_TAG("sequence"), XSD_TAG("choice"), XSD_TAG("all"), XSD_TAG("element"), XSD_TAG("group"), XSD_TAG("any")}:
             return None
-        minimum = occurrence(node.get("minOccurs"), inherited_min)
-        maximum = occurrence(node.get("maxOccurs"), inherited_max)
+        minimum = occurrence(node.get("minOccurs"), 1)
+        maximum = occurrence(node.get("maxOccurs"), 1)
         if node.tag == XSD_TAG("element"):
             key = self.declaration_key(source, node, "element")
-            return {
+            result = {
                 "kind": "element",
                 "element": self.key_name(key),
                 "minOccurs": minimum,
                 "maxOccurs": maximum,
             }
+            if node.get("name") and key:
+                result["localDefinition"] = self.describe_declaration(source, node, key)
+            return result
         if node.tag == XSD_TAG("any"):
             return {
                 "kind": "any",
@@ -187,17 +190,14 @@ class SchemaCompiler:
                 "minOccurs": minimum,
                 "maxOccurs": maximum,
             }
-        # PHRASE contains the DDI ExtLink and Link elements used in notes.
-        # Other referenced groups remain as before until their expansion is reviewed.
         if node.tag == XSD_TAG("group") and node.get("ref"):
             key = source.resolve_qname(node.get("ref"))
-            if key and key[1] == "PHRASE" and key in self.model_groups:
-                group_source, declaration = self.model_groups[key]
-                children = [self.particle(group_source, child) for child in declaration]
-                return {"kind": "group", "minOccurs": minimum, "maxOccurs": maximum,
-                        "children": [child for child in children if child is not None]}
+            if key not in self.model_groups or key in groups:
+                raise ValueError(f"Unresolved or recursive model group: {self.key_name(key)} in {source.path}")
+            source, node = self.model_groups[key]
+            groups = groups | {key}
         kind = node.tag.rsplit("}", 1)[-1]
-        children = [self.particle(source, child) for child in node]
+        children = [self.particle(source, child, groups) for child in node]
         children = [child for child in children if child is not None]
         return {"kind": kind, "minOccurs": minimum, "maxOccurs": maximum, "children": children}
 
@@ -301,6 +301,7 @@ class SchemaCompiler:
                     "minOccurs": effective_minimum,
                     "maxOccurs": node["maxOccurs"],
                     "groups": groups,
+                    **({"localDefinition": node["localDefinition"]} if "localDefinition" in node else {}),
                 })
             elif kind == "any":
                 effective_minimum = 0 if optional_context or any(group["kind"] == "choice" for group in groups) else node["minOccurs"]
@@ -314,7 +315,7 @@ class SchemaCompiler:
             else:
                 next_groups = groups
                 next_optional_context = optional_context or node.get("minOccurs", 1) == 0
-                if kind in {"choice", "sequence", "all"}:
+                if kind in {"choice", "sequence", "all", "group"}:
                     next_groups = groups + [{
                         "id": ".".join(str(part) for part in path),
                         "kind": kind,
@@ -336,6 +337,11 @@ class SchemaCompiler:
         if key in self._element_cache:
             return self._element_cache[key]
         source, declaration = self.global_elements[key]
+        result = self.describe_declaration(source, declaration, key)
+        self._element_cache[key] = result
+        return result
+
+    def describe_declaration(self, source: SchemaSource, declaration: ET.Element, key: tuple[str, str]) -> dict[str, Any]:
         type_key = source.resolve_qname(declaration.get("type"))
         inline_complex = declaration.find(XSD_TAG("complexType"))
         inline_simple = declaration.find(XSD_TAG("simpleType"))
@@ -360,7 +366,6 @@ class SchemaCompiler:
             "children": self.direct_children(definition.get("content")),
             "simpleType": self.describe_simple_type(type_key) if type_key in self.simple_types or (type_key and type_key[0] == XS) else None,
         }
-        self._element_cache[key] = result
         return result
 
     def build(self) -> dict[str, Any]:
@@ -397,7 +402,15 @@ def main() -> int:
     args = parser.parse_args()
     compiler = SchemaCompiler(args.schema)
     data = compiler.build()
-    rendered = json.dumps(data, ensure_ascii=False, indent=2, sort_keys=False) + "\n"
+    # Keep one element per line so expanded groups don't inflate the static
+    # assets with indentation and declaration changes remain easy to locate.
+    def compact(value: Any) -> str:
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+    fields = [f"  {compact(key)}: {compact(value)}" for key, value in data.items() if key != "elements"]
+    elements = [f"    {compact(key)}: {compact(value)}" for key, value in data["elements"].items()]
+    fields.append('  "elements": {\n' + ",\n".join(elements) + "\n  }")
+    rendered = "{\n" + ",\n".join(fields) + "\n}\n"
     rendered_script = "/* Generated by scripts/generate-schema.py. Do not edit manually. */\nwindow.DdiCodebookSchemaMetadata = " + rendered.rstrip() + ";\n"
     if args.check:
         if not args.output.exists() or args.output.read_text(encoding="utf-8") != rendered or not args.script_output.exists() or args.script_output.read_text(encoding="utf-8") != rendered_script:

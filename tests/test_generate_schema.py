@@ -77,6 +77,19 @@ class GenerateSchemaTests(unittest.TestCase):
         self.assertGreaterEqual(len(metadata["elements"]), 300)
         self.assertTrue(all(not Path(entry["path"]).is_absolute() for entry in metadata["sourceFiles"]))
 
+    def test_local_declarations_are_attached_to_their_parent_rules(self):
+        expected = {
+            "dataFingerprint": {"digitalFingerprintValue", "algorithmSpecification", "algorithmVersion"},
+            "developmentActivity": {"description", "outcome"},
+            "qualityStatement": {"otherQualityStatement"},
+            "standardsCompliance": {"complianceDescription"},
+        }
+        for parent, names in expected.items():
+            definition = self.generated["elements"][f"{{ddi:codebook:2_6}}{parent}"]
+            local = {rule["element"].split("}")[-1]: rule["localDefinition"] for rule in definition["children"] if "localDefinition" in rule}
+            self.assertTrue(names <= local.keys(), parent)
+            self.assertTrue(all(local[name]["type"] for name in names))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

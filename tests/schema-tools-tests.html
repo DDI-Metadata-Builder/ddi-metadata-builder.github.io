@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <title>DDI schema metadata tests</title>
 <script src="../assets/ddi-xml-document.js?v=ffc5f4b2a5"></script>
-<script src="../assets/ddi-schema-tools.js?v=3a60c5aac9"></script>
+<script src="../assets/ddi-schema-tools.js?v=357ef35180"></script>
 <pre id="results"></pre>
 <script>
   const results = [];
@@ -33,6 +33,96 @@
       assert(result.errors.some(error => error.includes('child order')), 'incorrect child order was not reported');
     });
 
+    function checkAcknowledgments(body, version = '2.6') {
+      const namespace = 'ddi:codebook:' + version.replace('.', '_');
+      const xml = '<codeBook xmlns="' + namespace + '" xmlns:h="http://www.w3.org/1999/xhtml" version="' + version + '">' +
+        '<docDscr ID="D1"><citation><titlStmt><titl>Document</titl></titlStmt><rspStmt><othId>' +
+        body + '</othId></rspStmt></citation></docDscr>' +
+        '<stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation></stdyDscr></codeBook>';
+      const result = DdiSchemaTools.validate(schema, new DOMParser().parseFromString(xml, 'application/xml'), { localNameFallback: version !== '2.6' });
+      return { errors: result.errors.filter(error => !error.includes('/@version must be "2.6".')), warnings: result.warnings };
+    }
+
+    test('othId accepts repeated and interleaved DDI paragraphs and inline content', () => {
+      for (const version of ['2.6', '2.5']) {
+        const result = checkAcknowledgments('Thanks <p>First <emph>group</emph></p><Link refs="D1"/><p>Second group</p>', version);
+        assert(!result.errors.length && !result.warnings.length, [...result.errors, ...result.warnings].join(' '));
+      }
+    });
+
+    test('othId accepts nested XHTML groups with the same local names as DDI', () => {
+      const result = checkAcknowledgments('<h:p>Thanks to <h:em>our team</h:em></h:p><h:p>And our partners</h:p>' +
+        '<h:table><h:thead><h:tr><h:th>Team</h:th></h:tr></h:thead>' +
+        '<h:tbody><h:tr><h:td>Data</h:td></h:tr></h:tbody></h:table>', '2.5');
+      assert(!result.errors.length && !result.warnings.length, [...result.errors, ...result.warnings].join(' '));
+    });
+
+    test('legacy fallback does not accept a paragraph from an unrelated namespace', () => {
+      const result = checkAcknowledgments('<p xmlns="urn:example">Other</p>', '2.5');
+      assert(result.warnings.some(warning => /\/othId\[\d+\]\/p: child/.test(warning)), result.warnings.join(' '));
+    });
+
+    test('nested XHTML group counts and order are still checked', () => {
+      const row = '<h:tr><h:td>Team</h:td></h:tr>';
+      for (const body of [
+        '<h:thead>' + row + '</h:thead>',
+        '<h:thead>' + row + '</h:thead><h:thead>' + row + '</h:thead><h:tbody>' + row + '</h:tbody>',
+        '<h:tbody>' + row + '</h:tbody><h:thead>' + row + '</h:thead>'
+      ]) {
+        const result = checkAcknowledgments('<h:table>' + body + '</h:table>');
+        assert(result.errors.some(error => /\/table\[\d+\]:/.test(error)), 'invalid XHTML table structure was not reported');
+      }
+    });
+
+    test('direct required choices still enforce their minimum and maximum', () => {
+      const group = { id: '0', kind: 'choice', minOccurs: 1, maxOccurs: 1 };
+      const key = name => '{urn:test}' + name;
+      const custom = { rootElement: key('root'), targetNamespace: 'urn:test', elements: {
+        [key('root')]: { children: ['a', 'b'].map(name => ({ element: key(name), minOccurs: 0, maxOccurs: 1, groups: [group] })) },
+        [key('a')]: {}, [key('b')]: {}
+      } };
+      const check = body => DdiSchemaTools.validate(custom, new DOMParser().parseFromString('<root xmlns="urn:test">' + body + '</root>', 'application/xml')).errors;
+      assert(check('').some(error => error.includes('at least')), 'missing choice was not reported');
+      assert(check('<a/><b/>').some(error => error.includes('at most')), 'multiple alternatives were not reported');
+      assert(check('<a/>').length === 0, 'valid choice was rejected');
+    });
+
+    const dataverse = await (await fetch('../examples/dataverse_example.xml')).text();
+    test('Dataverse 2.5 does not trigger false errors for nested particles', () => {
+      const documentXml = new DOMParser().parseFromString(dataverse, 'application/xml');
+      const result = DdiSchemaTools.validate(schema, documentXml, { localNameFallback: true });
+      const errors = result.errors.filter(error => !error.includes('/@version must be "2.6".'));
+      assert(errors.length === 0, errors.slice(0, 3).join(' '));
+    });
+
+    for (const [name, file] of Object.entries({ ICPSR: 'icpsr.xml', IPUMS: 'ipums_sample.xml', PEF: 'Portail E\u0301pide\u0301miologie-France.xml', GESIS: 'gesis-za10100.xml' })) {
+      const source = await (await fetch('../examples/' + encodeURIComponent(file))).text();
+      test(name + ' example has no false structural errors under 2.6 compatibility checks', () => {
+        const documentXml = new DOMParser().parseFromString(source, 'application/xml');
+        const result = DdiSchemaTools.validate(schema, documentXml, { localNameFallback: true });
+        const errors = result.errors.filter(error => !error.includes('/@version must be "2.6".'));
+        assert(errors.length === 0, errors.slice(0, 3).join(' '));
+        if (name === 'PEF') assert(result.warnings.length === 0, result.warnings.join(' '));
+      });
+    }
+
+    const isrdi = await (await fetch('../examples/ISRDI.xml')).text();
+    test('ISRDI paragraphs in othId do not trigger unknown-child warnings', () => {
+      const documentXml = new DOMParser().parseFromString(isrdi, 'application/xml');
+      assert(documentXml.getElementsByTagNameNS('*', 'othId').length > 0, 'ISRDI acknowledgment fixture is missing');
+      const result = DdiSchemaTools.validate(schema, documentXml, { localNameFallback: true });
+      const warnings = result.warnings.filter(warning => /\/othId\[\d+\]\/p: child/.test(warning));
+      assert(warnings.length === 0, warnings.join(' '));
+    });
+
+    test('local element attributes are checked and fingerprint values remain required', () => {
+      const xml = '<codeBook xmlns="ddi:codebook:2_6" version="2.6"><stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation><stdyInfo><qualityStatement><otherQualityStatement xml:lang="en" unexpected="x">Text</otherQualityStatement></qualityStatement></stdyInfo></stdyDscr><fileDscr><fileTxt><dataFingerprint type="UNF"><algorithmVersion>1</algorithmVersion></dataFingerprint></fileTxt></fileDscr></codeBook>';
+      const result = DdiSchemaTools.validate(schema, new DOMParser().parseFromString(xml, 'application/xml'));
+      assert(result.errors.some(error => error.includes('digitalFingerprintValue') && error.includes('at least')), 'missing fingerprint value was not reported');
+      assert(result.warnings.some(warning => warning.includes('otherQualityStatement') && warning.includes('@unexpected')), 'undeclared local attribute was not reported');
+      assert(!result.warnings.some(warning => warning.includes('no declaration was found')), result.warnings.join(' '));
+    });
+
     test('generic DOM helpers insert a schema child in DDI order', () => {
       const state = DdiXmlDocument.parse('<codeBook xmlns="ddi:codebook:2_6" version="2.6"><stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation></stdyDscr></codeBook>');
       const root = state.document.documentElement;
@@ -44,7 +134,7 @@
     document.querySelector('#results').textContent = results.join('\n');
     if (results.some(result => result.startsWith('FAIL'))) throw new Error('Schema metadata tests failed.');
   })().catch(error => {
-    document.querySelector('#results').textContent = 'FAIL  schema metadata could not be loaded\n      ' + error.message;
+    if (!results.some(result => result.startsWith('FAIL'))) document.querySelector('#results').textContent = 'FAIL  schema metadata could not be loaded\n      ' + error.message;
     throw error;
   });
 </script>

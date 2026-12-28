@@ -181,6 +181,7 @@ Implementation notes:
 - When no variables exist, show + Add Variable; show the first empty Variable block only after the user selects it. Imported variables remain visible. Only additional Variable blocks have a remove control; the first has none.
 - Each Variable block contains its attributes and the corresponding Variable location, Variable information, Question, Categories, Variable format, Summary statistics and Variable notes sections. Add and remove whole Variable blocks inline.
 - `VAR03` references the same element for its block and attribute display; do not generate duplicate variable elements.
+- Display the `dataDscr / var` path and documentation link directly below the Variable name input.
 - Keep the Variable external-link URI control in its existing position under each variable. Do not mark it unconditionally mandatory.
 - Display Question ID within the question block. Question references select existing question IDs.
 - Display Category value and Category label aligned in one row on wide screens; omit the DDI path beneath the Category block itself, while retaining each child element’s path.

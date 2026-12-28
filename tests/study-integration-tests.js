@@ -19,6 +19,13 @@ test('Mode switches preserve source XML exactly',()=>{const before=xml();run("se
 test('Mode switches preserve nested concepts in Comprehensive-only fields',()=>{run("importXml('<codeBook xmlns=\"ddi:codebook:2_6\" version=\"2.6\"><docDscr><citation><titlStmt><titl>D</titl></titlStmt></citation></docDscr><stdyDscr><citation><titlStmt><titl>S</titl></titlStmt></citation><method><dataColl><timeMeth>Panel<concept vocab=\"DDI\">Longitudinal</concept></timeMeth></dataColl></method></stdyDscr></codeBook>');setMode('simple')");assert(!d.querySelector('#study-profile [data-doc-field="STD28"]'));run("setMode('comprehensive')");set(node('method/dataColl/timeMeth'),'Panel revised');assert(xml().includes('<concept vocab="DDI">Longitudinal</concept>'));assert(!xml().includes('PanelLongitudinal'));});
 test('Document, file and variable workflows remain connected',()=>{set('[data-field="docTitle"]','Updated document');set('[data-field="fileName"]','sample.csv');d.querySelector('#addVariable').click();set('[data-variable="0"][data-key="name"]','age');set('[data-variable="0"][data-key="label"]','Age');assert(xml().includes('Updated document'));assert(xml().includes('sample.csv'));assert(xml().includes('name="age"'));assert(xml().includes('<labl>Age</labl>'));});
 test('Loading another example replaces prior profile data',()=>{run('importXml('+JSON.stringify(window.DdiExampleXml.gesis)+')');assert(!xml().includes('Panel revised'));assert(xml().includes('ZA10100'));assert(xml().includes('GLES Cross-Section 2025'));});
-test('Profile requirements are separate from schema checks',()=>{run("setMode('simple')");d.querySelector('#validateXml').click();assert(d.querySelector('#studyProfileValidation').textContent.includes('Study profile:'));assert(d.querySelector('#studyProfileValidation').textContent.includes('Repository-specific validation: not performed'));});
+test('Validation hides recommendations but reports missing required titles',()=>{
+  run("setMode('simple')");
+  d.querySelector('#validateXml').click();
+  assert(d.querySelector('#studyProfileValidation').textContent === '', 'Recommendations should not appear in the validation summary');
+  run(`importXml('<codeBook xmlns="ddi:codebook:2_6" version="2.6"><stdyDscr><citation><titlStmt><titl/></titlStmt></citation></stdyDscr></codeBook>')`);
+  d.querySelector('#validateXml').click();
+  assert(d.querySelector('#studyProfileValidation').textContent.includes('Study title is required.'), 'The required title error should remain visible');
+});
 out.textContent+='\n'+passed+' passed; '+failed+' failed.';
 };

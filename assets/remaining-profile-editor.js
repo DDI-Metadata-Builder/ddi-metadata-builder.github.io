@@ -40,7 +40,7 @@
       if(descriptions)profile={...profile,title:descriptions.title,description:descriptions.description,headings:descriptions.headings,groups:profile.groups.map(group=>({...group,description:descriptions.groups[group.rows[0].id+':'+group.rows[0].component]??group.description}))};
       super(host,profile,schema,changed);this.byId=Object.fromEntries(profile.fields.map(f=>[f.id,f]));host.classList.add('remaining-profile');}
     id(node){if(!this.ids.has(node))this.ids.set(node,this.profile.key+'-node-'+(++this.next));const id=this.ids.get(node);this.refs.set(id,node);return id;}
-    attribute(node,name,label,optional=false){
+    attribute(node,name,label,optional=false,extra=''){
       if(name==='xml:lang')return super.attribute(node,name,label||'');
       const rule=this.store.attributeRule(node,name);if(!rule)return '';
       if(name==='otherType'&&node.getAttribute('type')!=='other')return '';
@@ -54,13 +54,13 @@
         const suggestions=node.localName==='otherMat'&&name==='level';
         control='<input'+attrs+' value="'+esc(value)+'"'+(suggestions?' list="'+id+'-options"':'')+'>'+(suggestions?'<datalist id="'+id+'-options">'+['data','datafile','studydsc','study'].map(v=>'<option value="'+v+'">').join('')+'</datalist>':'');
       }
-      return '<div class="field"><label for="'+id+'">'+esc(label||labels[name]||name)+'</label>'+control+'</div>';
+      return '<div class="field"><label for="'+id+'">'+esc(label||labels[name]||name)+'</label>'+control+extra+'</div>';
     }
     attrs(node,f,omitName=false){const names=(this.mode==='simple'?(f.id==='VAR03'?['name']:f.id==='VAR08'?[]:f.attributes):f.attributes).filter(a=>!omitName||a!=='name');const controls=names.filter(a=>a!=='xml:lang').map(a=>this.attribute(node,a)).join('');return controls?'<div class="doc-inputs">'+controls+'</div>':'';}
     field(parent,node,f,index,count){
       if(f.attribute){return '<div class="doc-entry" data-doc-field="'+f.id+'"><div class="doc-inputs">'+this.attribute(node,f.attribute,f.label,f.id==='LEGACY_LINK')+'</div>'+this.help(f.path,[f.attribute])+'</div>';}
       if(f.component==='Attribute group'||f.id==='VAR11'){
-        return '<div class="doc-entry" data-doc-field="'+f.id+'" data-doc-index="'+index+'">'+(f.id==='VAR03'?'':'<div class="title-label-row"><label>'+esc(f.label)+(count>1?' '+(index+1):'')+'</label><span class="doc-entry-actions">'+(f.id!=='MAT01'&&f.attributes.includes('xml:lang')?this.attribute(node,'xml:lang'):'')+(index>0?this.remove(parent,node,f.label):'')+'</span></div>')+this.attrs(node,f,f.id==='VAR03')+this.help(f.path,f.attributes)+'</div>';
+        return '<div class="doc-entry" data-doc-field="'+f.id+'" data-doc-index="'+index+'">'+(f.id==='VAR03'?'':'<div class="title-label-row"><label>'+esc(f.label)+(count>1?' '+(index+1):'')+'</label><span class="doc-entry-actions">'+(f.id!=='MAT01'&&f.attributes.includes('xml:lang')?this.attribute(node,'xml:lang'):'')+(index>0?this.remove(parent,node,f.label):'')+'</span></div>')+this.attrs(node,f,f.id==='VAR03')+(f.id==='VAR03'?'':this.help(f.path,f.attributes))+'</div>';
       }
       let html=super.field(parent,node,{...f,component:f.component.startsWith('Textarea')?'Textarea':f.component},index,count);
       if(f.component==='Number input')html=html.replace('data-doc-text="true"','data-doc-text="true" type="number" min="0" step="1"');
@@ -89,7 +89,7 @@
         const parts=f.path.split('/'),name=parts.pop();
         body=this.contexts(node,base,parts.join('/')).map(parent=>{
           const nodes=this.store.rows(parent,name);repeated=nodes.length>1;
-          return nodes.map((n,i)=>'<div class="profile-repeat">'+((first.repeat&&repeated)||f.attributes.includes('xml:lang')?this.heading(n,parent,{...f,label:first.label},i,nodes.length,group.description):'')+this.attrs(n,f)+(first.id==='VAR08'?'':this.help(f.path,f.attributes))+(first.id==='VAR08'?'<div class="category-fields">':'')+group.rows.slice(1).map(row=>this.rows(n,f.path,row)).join('')+(first.id==='VAR08'?'</div>':'')+'</div>').join('')+(first.repeat?this.add(parent,name,first.label):'');
+          return nodes.map((n,i)=>'<div class="profile-repeat">'+((first.repeat&&repeated)||f.attributes.includes('xml:lang')?this.heading(n,parent,{...f,label:first.label},i,nodes.length,group.description):'')+this.attrs(n,f)+(first.id!=='VAR08'&&f.attributes.length?this.help(f.path,f.attributes):'')+(first.id==='VAR08'?'<div class="category-fields">':'')+group.rows.slice(1).map(row=>this.rows(n,f.path,row)).join('')+(first.id==='VAR08'?'</div>':'')+(first.id!=='VAR08'&&!f.attributes.length?this.help(f.path,f.attributes):'')+'</div>').join('')+(first.repeat?this.add(parent,name,first.label):'');
         }).join('');
         if(!this.active(f)&&!group.rows.slice(1).some(row=>this.active(this.byId[row.id])))return '';
       }else body=group.rows.filter(row=>row.id!=='VAR16').map(row=>this.rows(node,base,row)).join('');
@@ -138,7 +138,7 @@
           const label=group.rows[0].label, description=spec?.groups?.['VAR03:Nested block']??spec?.groups?.[key]??group.description;
           return this.group(data,this.profile.basePath,0)+variables.map((variable,i)=>{
             const attributeRow=group.rows.find(row=>row.id==='VAR03'),labelRow=group.rows.find(row=>row.id==='VAR06');
-            const fields='<div class="variable-info-top">'+this.attribute(variable,'name')+(labelRow?this.rows(variable,f.path,labelRow):'')+'</div>'+this.rows(variable,f.path,attributeRow)+group.rows.filter(row=>!['VAR03','VAR06'].includes(row.id)).map(row=>this.rows(variable,f.path,row)).join('');
+            const fields='<div class="variable-info-top">'+this.attribute(variable,'name',null,false,this.help(f.path))+(labelRow?this.rows(variable,f.path,labelRow):'')+'</div>'+this.rows(variable,f.path,attributeRow)+group.rows.filter(row=>!['VAR03','VAR06'].includes(row.id)).map(row=>this.rows(variable,f.path,row)).join('');
             const header={...group,label:group.label,description:group.description};
             const variableKey=this.id(variable)+'-variable';
             return '<details class="doc-instance variable-instance section doc-section" data-doc-tone="'+['aqua','purple','blue'][i%3]+'" data-profile-instance="VAR03" data-doc-group="'+variableKey+'"'+(this.closed.has(variableKey)?'':' open')+'><summary class="section-head"><span class="profile-section-heading"><h3>Variable '+(i+1)+'</h3>'+(i>0?this.remove(data,variable,'variable'):'')+'</span>'+this.description(description)+'</summary><div class="variable-instance-body">'+this.section(variable,2,header,fields)+this.profile.groups.slice(3).map((_,j)=>this.group(variable,f.path,j+3)).join('')+this.legacyLink(variable)+'</div></details>';
