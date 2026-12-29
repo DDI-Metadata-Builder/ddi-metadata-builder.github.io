@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>DDI XSD validation comparison</title>
+<script>window.DdiXsdTestMainThread = new URLSearchParams(location.search).has('main');</script>
+<script src="../assets/ddi-codebook-2.6-schema.js"></script>
+<script src="../assets/ddi-schema-tools.js"></script>
+<script src="../assets/xsd-validation.js"></script>
+<script src="../assets/example-icpsr.js"></script><script src="../assets/example-dataverse.js"></script><script src="../assets/example-ipums.js"></script><script src="../assets/example-pef.js"></script><script src="../assets/example-gesis.js"></script>
+<pre id="results">Running…</pre>
+<script>
+(async()=>{
+const lines=[], assert=(ok,message)=>{if(!ok)throw Error(message)};
+async function test(name,fn){try{await fn();lines.push('PASS '+name)}catch(e){lines.push('FAIL '+name+': '+e.message)}document.querySelector('#results').textContent=lines.join('\n');}
+const old=xml=>{const doc=new DOMParser().parseFromString(xml,'application/xml'),legacy=doc.documentElement.namespaceURI!=='ddi:codebook:2_6';const r=DdiSchemaTools.validate(DdiCodebookSchemaMetadata,doc,{localNameFallback:legacy});return legacy?r.errors.filter(e=>!e.includes('/@version must be "2.6".')):r.errors;};
+for(const key of ['icpsr','dataverse','ipums','pef','gesis']) await test(key+' comparison',async()=>{const xml=DdiExampleXml[key],r=await DdiXsdValidation.validate(xml);assert(r.version==='2.5'&&r.valid,'2.5 XSD rejected example');assert(old(xml).length===0,'old checker differs on example');});
+const base='<codeBook xmlns="ddi:codebook:2_6" version="2.6"><stdyDscr><citation><titlStmt><titl>Study</titl></titlStmt></citation></stdyDscr></codeBook>';
+await test('valid 2.6',async()=>{assert((await DdiXsdValidation.validate(base)).valid,'valid document rejected');assert(old(base).length===0,'old checker rejected valid control');});
+await test('missing title detected by both',async()=>{let x=base.replace('<titl>Study</titl>','');assert(!(await DdiXsdValidation.validate(x)).valid,'XSD missed missing title');assert(old(x).length>0,'old checker missed missing title');});
+await test('undeclared attribute: old checker warns but XSD rejects',async()=>{let x=base.replace('version="2.6"','version="2.6" translationDate="not-a-date"');let r=await DdiXsdValidation.validate(x);assert(!r.valid&&r.diagnostics.some(x=>x.includes('translationDate')),'XSD missed undeclared attribute');assert(old(x).length===0,'old checker behavior changed');});
+await test('unsupported version is not silently treated as 2.6',async()=>{try{await DdiXsdValidation.validate(base.replace('ddi:codebook:2_6','ddi:codebook:2_4'));throw Error('accepted unsupported version')}catch(e){assert(e.message.includes('Unsupported XML namespace'),e.message)}});
+lines.push('DONE');document.querySelector('#results').textContent=lines.join('\n');
+})();
+</script>

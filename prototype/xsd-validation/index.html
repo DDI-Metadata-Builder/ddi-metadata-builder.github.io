@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DDI XSD validation prototype</title>
+<style>
+body{max-width:920px;margin:2rem auto;padding:0 1rem;font:16px/1.5 system-ui;color:#20344a}button,input{font:inherit}button{padding:.5rem .8rem;cursor:pointer}label{display:block;margin:1rem 0}#status{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:1rem;border-radius:8px}a{color:#215ea3}
+</style>
+<script src="schema-files.js"></script>
+<script src="schema-25-files.js"></script>
+<script src="../../assets/example-icpsr.js"></script><script src="../../assets/example-dataverse.js"></script><script src="../../assets/example-ipums.js"></script><script src="../../assets/example-pef.js"></script><script src="../../assets/example-gesis.js"></script>
+</head>
+<body>
+<h1>DDI XSD validation prototype</h1>
+<p>This prototype checks XML against the DDI Codebook 2.5 or 2.6 XSD using xmllint-wasm. The schema is selected from the document's namespace.</p>
+<p>XML is processed in the browser. The original XML is not changed.</p>
+<button id="run" type="button">Test five examples and controls</button>
+<label>Or choose an XML file: <input id="file" type="file" accept=".xml,text/xml,application/xml"></label>
+<pre id="status" role="status">Ready.</pre>
+<a href="../../index.html">Return to Studio</a>
+<script src="prototype.js"></script>
+</body>
+</html>
